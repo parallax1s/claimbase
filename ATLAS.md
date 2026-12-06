@@ -3,7 +3,7 @@
 Fog-of-war over the claim graph: lit where judged, dim where extracted,
 dark where the mole has not yet dug.
 
-run 47510675928 · sources 2773 · claims 72367 · edges 1279 · verified 73
+run 47638087749 · sources 2773 · claims 72367 · edges 1279 · verified 73
 
 ## Districts
 
