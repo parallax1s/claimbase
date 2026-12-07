@@ -1,0 +1,21 @@
+{
+  "run_id": "47811141990",
+  "since": "2026-11-23",
+  "feeds_polled": 6,
+  "items_seen": 33,
+  "items_new": 22,
+  "items_changed": 0,
+  "items_skipped": 11,
+  "claims_retired": 0,
+  "orphan_claims_pruned": 0,
+  "claims_extracted": 160,
+  "tasks_enqueued": {
+    "refine": 56,
+    "extract": 22,
+    "identity_edge": 311,
+    "attach": 32
+  },
+  "warnings": [
+    "blog-rss: HTTP Error 403: Forbidden"
+  ]
+}
