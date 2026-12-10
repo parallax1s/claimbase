@@ -3,37 +3,37 @@
 Fog-of-war over the claim graph: lit where judged, dim where extracted,
 dark where the mole has not yet dug.
 
-run 48329092029 · sources 2849 · claims 74209 · edges 1279 · verified 73
+run 48597950995 · sources 2875 · claims 74722 · edges 1279 · verified 73
 
 ## Districts
 
 ```text
 Multi-Agent LLM Systems                ░░░░░░░░░░    560 claims  ⚡0
 Anthropic Company Moves                ▓░░░░░░░░░    538 claims  ⚡0
-Cross-Modal Knowledge Distillation     ░░░░░░░░░░    429 claims  ⚡0
+Cross-Modal Knowledge Distillation     ░░░░░░░░░░    430 claims  ⚡0
 Latent Variable and Neural Models      ░░░░░░░░░░    338 claims  ⚡0
 Control Monitor Benchmarks             ░░░░░░░░░░    324 claims  ⚡0
-LLM Architecture Research              ░░░░░░░░░░    288 claims  ⚡0
-prediction · accuracy · predictions    ░░░░░░░░░░    256 claims  ⚡0
-AI Existential Risk Discourse          ▓░░░░░░░░░    228 claims  ⚡0
+LLM Architecture Research              ░░░░░░░░░░    292 claims  ⚡0
+prediction · accuracy · predictions    ░░░░░░░░░░    257 claims  ⚡0
+AI Existential Risk Discourse          ▓░░░░░░░░░    234 claims  ⚡0
 training · models · ground             ░░░░░░░░░░    222 claims  ⚡0
-Temporal Image Consistency             ░░░░░░░░░░    203 claims  ⚡0
+Temporal Image Consistency             ░░░░░░░░░░    205 claims  ⚡0
 Neural Decoding and Brain-AI           ░░░░░░░░░░    199 claims  ⚡0
 Model Arena Leaderboard Churn          ▓▓▓▓░░░░░░    193 claims  ⚡0
 jensen · huang · nvidia                ░░░░░░░░░░    192 claims  ⚡0
-Benchmark Baselines and Agent Scaling  ░░░░░░░░░░    175 claims  ⚡0
+Benchmark Baselines and Agent Scaling  ░░░░░░░░░░    177 claims  ⚡0
 layers · layer · spatial               ░░░░░░░░░░    172 claims  ⚡0
-semantic · inference · task            ░░░░░░░░░░    168 claims  ⚡0
-Corrigibility Value Tension            ░░░░░░░░░░    164 claims  ⚡0
+semantic · inference · task            ░░░░░░░░░░    169 claims  ⚡0
+Corrigibility Value Tension            ░░░░░░░░░░    165 claims  ⚡0
 Alignment Faking Detection Thresholds  ░░░░░░░░░░    157 claims  ⚡0
-astra · gpt · sol                      ░░░░░░░░░░    156 claims  ⚡0
-AI Welfare and Moral Status            ░░░░░░░░░░    151 claims  ⚡0
-Claude Adaptive Thinking Toggle        ░░░░░░░░░░    147 claims  ⚡0
+astra · gpt · sol                      ░░░░░░░░░░    157 claims  ⚡0
+AI Welfare and Moral Status            ░░░░░░░░░░    152 claims  ⚡0
+Claude Adaptive Thinking Toggle        ░░░░░░░░░░    148 claims  ⚡0
 modality · modalities · multimodal     ░░░░░░░░░░    141 claims  ⚡0
 OpenAI Political PAC Activity          ▓░░░░░░░░░    140 claims  ⚡0
-alignment · generalisation · work      ░░░░░░░░░░    138 claims  ⚡0
+alignment · generalisation · work      ░░░░░░░░░░    139 claims  ⚡0
 Weak-to-Strong Generalization          ░░░░░░░░░░    136 claims  ⚡0
-… and 7060 smaller districts (66592 claims)
+… and 7095 smaller districts (67075 claims)
 ```
 
 ## Sharpest fault
