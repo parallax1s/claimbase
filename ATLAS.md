@@ -3,37 +3,37 @@
 Fog-of-war over the claim graph: lit where judged, dim where extracted,
 dark where the mole has not yet dug.
 
-run 48597950995 · sources 2875 · claims 74722 · edges 1279 · verified 73
+run 48844275333 · sources 2901 · claims 75671 · edges 1279 · verified 73
 
 ## Districts
 
 ```text
-Multi-Agent LLM Systems                ░░░░░░░░░░    560 claims  ⚡0
-Anthropic Company Moves                ▓░░░░░░░░░    538 claims  ⚡0
-Cross-Modal Knowledge Distillation     ░░░░░░░░░░    430 claims  ⚡0
-Latent Variable and Neural Models      ░░░░░░░░░░    338 claims  ⚡0
-Control Monitor Benchmarks             ░░░░░░░░░░    324 claims  ⚡0
-LLM Architecture Research              ░░░░░░░░░░    292 claims  ⚡0
-prediction · accuracy · predictions    ░░░░░░░░░░    257 claims  ⚡0
-AI Existential Risk Discourse          ▓░░░░░░░░░    234 claims  ⚡0
-training · models · ground             ░░░░░░░░░░    222 claims  ⚡0
+Multi-Agent LLM Systems                ░░░░░░░░░░    564 claims  ⚡0
+Anthropic Company Moves                ▓░░░░░░░░░    539 claims  ⚡0
+Cross-Modal Knowledge Distillation     ░░░░░░░░░░    441 claims  ⚡0
+Latent Variable and Neural Models      ░░░░░░░░░░    343 claims  ⚡0
+Control Monitor Benchmarks             ░░░░░░░░░░    325 claims  ⚡0
+LLM Architecture Research              ░░░░░░░░░░    293 claims  ⚡0
+prediction · accuracy · predictions    ░░░░░░░░░░    260 claims  ⚡0
+AI Existential Risk Discourse          ▓░░░░░░░░░    235 claims  ⚡0
+training · models · ground             ░░░░░░░░░░    229 claims  ⚡0
 Temporal Image Consistency             ░░░░░░░░░░    205 claims  ⚡0
-Neural Decoding and Brain-AI           ░░░░░░░░░░    199 claims  ⚡0
+Neural Decoding and Brain-AI           ░░░░░░░░░░    202 claims  ⚡0
 Model Arena Leaderboard Churn          ▓▓▓▓░░░░░░    193 claims  ⚡0
 jensen · huang · nvidia                ░░░░░░░░░░    192 claims  ⚡0
 Benchmark Baselines and Agent Scaling  ░░░░░░░░░░    177 claims  ⚡0
 layers · layer · spatial               ░░░░░░░░░░    172 claims  ⚡0
-semantic · inference · task            ░░░░░░░░░░    169 claims  ⚡0
+semantic · inference · task            ░░░░░░░░░░    171 claims  ⚡0
 Corrigibility Value Tension            ░░░░░░░░░░    165 claims  ⚡0
-Alignment Faking Detection Thresholds  ░░░░░░░░░░    157 claims  ⚡0
+Alignment Faking Detection Thresholds  ░░░░░░░░░░    160 claims  ⚡0
 astra · gpt · sol                      ░░░░░░░░░░    157 claims  ⚡0
 AI Welfare and Moral Status            ░░░░░░░░░░    152 claims  ⚡0
-Claude Adaptive Thinking Toggle        ░░░░░░░░░░    148 claims  ⚡0
-modality · modalities · multimodal     ░░░░░░░░░░    141 claims  ⚡0
+Claude Adaptive Thinking Toggle        ░░░░░░░░░░    149 claims  ⚡0
+alignment · generalisation · work      ░░░░░░░░░░    143 claims  ⚡0
+modality · modalities · multimodal     ░░░░░░░░░░    142 claims  ⚡0
 OpenAI Political PAC Activity          ▓░░░░░░░░░    140 claims  ⚡0
-alignment · generalisation · work      ░░░░░░░░░░    139 claims  ⚡0
-Weak-to-Strong Generalization          ░░░░░░░░░░    136 claims  ⚡0
-… and 7095 smaller districts (67075 claims)
+Frontier Safety Frameworks             ▓░░░░░░░░░    137 claims  ⚡0
+… and 7154 smaller districts (67956 claims)
 ```
 
 ## Sharpest fault
