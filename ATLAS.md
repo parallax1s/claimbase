@@ -3,22 +3,22 @@
 Fog-of-war over the claim graph: lit where judged, dim where extracted,
 dark where the mole has not yet dug.
 
-run 48844275333 · sources 2901 · claims 75671 · edges 1279 · verified 73
+run 49000352995 · sources 2902 · claims 75894 · edges 1279 · verified 73
 
 ## Districts
 
 ```text
-Multi-Agent LLM Systems                ░░░░░░░░░░    564 claims  ⚡0
-Anthropic Company Moves                ▓░░░░░░░░░    539 claims  ⚡0
+Multi-Agent LLM Systems                ░░░░░░░░░░    567 claims  ⚡0
+Anthropic Company Moves                ▓░░░░░░░░░    540 claims  ⚡0
 Cross-Modal Knowledge Distillation     ░░░░░░░░░░    441 claims  ⚡0
 Latent Variable and Neural Models      ░░░░░░░░░░    343 claims  ⚡0
-Control Monitor Benchmarks             ░░░░░░░░░░    325 claims  ⚡0
+Control Monitor Benchmarks             ░░░░░░░░░░    328 claims  ⚡0
 LLM Architecture Research              ░░░░░░░░░░    293 claims  ⚡0
 prediction · accuracy · predictions    ░░░░░░░░░░    260 claims  ⚡0
 AI Existential Risk Discourse          ▓░░░░░░░░░    235 claims  ⚡0
 training · models · ground             ░░░░░░░░░░    229 claims  ⚡0
 Temporal Image Consistency             ░░░░░░░░░░    205 claims  ⚡0
-Neural Decoding and Brain-AI           ░░░░░░░░░░    202 claims  ⚡0
+Neural Decoding and Brain-AI           ░░░░░░░░░░    203 claims  ⚡0
 Model Arena Leaderboard Churn          ▓▓▓▓░░░░░░    193 claims  ⚡0
 jensen · huang · nvidia                ░░░░░░░░░░    192 claims  ⚡0
 Benchmark Baselines and Agent Scaling  ░░░░░░░░░░    177 claims  ⚡0
@@ -32,8 +32,8 @@ Claude Adaptive Thinking Toggle        ░░░░░░░░░░    149 cla
 alignment · generalisation · work      ░░░░░░░░░░    143 claims  ⚡0
 modality · modalities · multimodal     ░░░░░░░░░░    142 claims  ⚡0
 OpenAI Political PAC Activity          ▓░░░░░░░░░    140 claims  ⚡0
-Frontier Safety Frameworks             ▓░░░░░░░░░    137 claims  ⚡0
-… and 7154 smaller districts (67956 claims)
+Frontier Safety Frameworks             ▓░░░░░░░░░    138 claims  ⚡0
+… and 7166 smaller districts (68176 claims)
 ```
 
 ## Sharpest fault

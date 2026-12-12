@@ -1,15 +1,15 @@
 {
-  "generated_run": "48844275333",
+  "generated_run": "49000352995",
   "counts": {
-    "sources": 2901,
-    "claims": 75671,
+    "sources": 2902,
+    "claims": 75894,
     "edges": 761,
     "pending_tasks": {
-      "identity": 5544,
-      "edge": 76726,
-      "refine": 12608,
-      "attach": 7000,
-      "extract": 745
+      "identity": 5580,
+      "edge": 77083,
+      "refine": 12678,
+      "attach": 7080,
+      "extract": 746
     }
   },
   "claims": [
@@ -1364422,6 +1364422,2236 @@
       "support_in_text": 0.35,
       "quote": "\"It is not your duty to complete the work, but neither are you free to desist from it.\" (Pirkei Avot 2:16) ↩︎",
       "run_id": "48844275333",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127792",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Scheming assessments, which is our program for embedded evaluations.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Scheming assessments, which is our program for embedded evaluations.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127793",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Part 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Part 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127794",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Part 2: Evaluation assessments: Check whether the developer's evaluations",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Part 2: Evaluation assessments: Check whether the developer's evaluations and red teaming would have caught a scheming model.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127795",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "red teaming would have caught a scheming model.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "Part 2: Evaluation assessments: Check whether the developer's evaluations and red teaming would have caught a scheming model.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127796",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Part 3: Oversight assessments: Check whether a scheming model acting inside the AI developer would be detected by the developer's monitoring.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Part 3: Oversight assessments: Check whether a scheming model acting inside the AI developer would be detected by the developer's monitoring.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127797",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Method assessments: We proactively red-team the methods that the other three parts rely on, e.g. running monitorability evals to understand whether the chain-of-thought is sufficiently monitorable.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "Method assessments: We proactively red-team the methods that the other three parts rely on, e.g. running monitorability evals to understand whether the chain-of-thought is sufficiently monitorable.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127798",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Incident investigations: Incidents can either be investigated as evidence for any of the three parts or as a standalone investigation that focuses on a single incident or phenomenon.",
+      "type": "descriptive",
+      "support_in_text": 0.6,
+      "quote": "Incident investigations: Incidents can either be investigated as evidence for any of the three parts or as a standalone investigation that focuses on a single incident or phenomenon.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127799",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Science of embedded evaluations: How we have reorganized Apollo Research to support scheming assessments.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Incident investigations: Incidents can either be investigated as evidence for any of the three parts or as a standalone investigation that focuses on a single incident or phenomenon. Science of embedded evaluations: How we have reorganized Apollo Research to support scheming assessments.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127800",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We have three teams",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "Science of embedded evaluations: How we have reorganized Apollo Research to support scheming assessments. We have three teams",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127801",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Applied research: Build and understand the science for scheming assessments, e.g. threat modelling, and other conceptual work.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Applied research: Build and understand the science for scheming assessments, e.g. threat modelling, and other conceptual work.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127802",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Fundamental research: Fundamental research bets that would strongly increase our understanding of how scheming develops.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Fundamental research: Fundamental research bets that would strongly increase our understanding of how scheming develops.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127803",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "doesn't have to, feed into the embedded team.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Fundamental research: Fundamental research bets that would strongly increase our understanding of how scheming develops. This can, but doesn't have to, feed into the embedded team.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127804",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Scheming assessments are still nascent",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Scheming assessments are still nascent and there is a lot more research to be done.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127805",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "there is a lot more research to be done.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Scheming assessments are still nascent and there is a lot more research to be done.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127806",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "our other work, please see our careers page.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We’re hiring across many roles. If you’re interested in scheming assessments and our other work, please see our careers page.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127807",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Apollo Research has always focused on scheming since we announced the organization in 2023.",
+      "type": "statistical",
+      "support_in_text": 0.23,
+      "quote": "Apollo Research has always focused on scheming since we announced the organization in 2023.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127808",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We showed that GPT-4, acting as a trading agent, would trade on insider information and then hide this from its manager.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Apollo Research has always focused on scheming since we announced the organization in 2023. We showed that GPT-4, acting as a trading agent, would trade on insider information and then hide this from its manager.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127809",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "In 2024 we showed that frontier models are capable of in-context scheming, such as disabling oversight or sandbagging, when given a goal that conflicts with their developers'.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "We showed that GPT-4, acting as a trading agent, would trade on insider information and then hide this from its manager. In 2024 we showed that frontier models are capable of in-context scheming, such as disabling oversight or sandbagging, when given a goal that conflicts with their developers'.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127810",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "In 2025 we worked with OpenAI to stress-test anti-scheming training",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…that frontier models are capable of in-context scheming, such as disabling oversight or sandbagging, when given a goal that conflicts with their developers'. In 2025 we worked with OpenAI to stress-test anti-scheming training, and found that it reduced covert actions but did not eliminate them.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127811",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "found that it reduced covert actions",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "…that frontier models are capable of in-context scheming, such as disabling oversight or sandbagging, when given a goal that conflicts with their developers'. In 2025 we worked with OpenAI to stress-test anti-scheming training, and found that it reduced covert actions but did not eliminate them.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127812",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "did not eliminate them.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "…that frontier models are capable of in-context scheming, such as disabling oversight or sandbagging, when given a goal that conflicts with their developers'. In 2025 we worked with OpenAI to stress-test anti-scheming training, and found that it reduced covert actions but did not eliminate them.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127813",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "In 2026, again with OpenAI, we found that capabilities-focused RL increases both metagaming, i.e. proactive reasoning about oversight, and reward seeking, i.e. the model intrinsically values reward.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…anti-scheming training, and found that it reduced covert actions but did not eliminate them. In 2026, again with OpenAI, we found that capabilities-focused RL increases both metagaming, i.e. proactive reasoning about oversight, and reward seeking, i.e. the model intrinsically values reward.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127814",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Scheming threats are most concerning inside frontier AI developers.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Scheming threats are most concerning inside frontier AI developers.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127815",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "In AI Behind Closed Doors (2025) we argued that the most capable systems are deployed inside the companies that build them first, and that this could lead to loss of control incidents.",
+      "type": "statistical",
+      "support_in_text": 0.42,
+      "quote": "Scheming threats are most concerning inside frontier AI developers. In AI Behind Closed Doors (2025) we argued that the most capable systems are deployed inside the companies that build them first, and that this could lead to loss of control incidents.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127816",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "In 2026, the OpenAI",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "In AI Behind Closed Doors (2025) we argued that the most capable systems are deployed inside the companies that build them first, and that this could lead to loss of control incidents. In 2026, the OpenAI and Hugging Face incident showed a concrete case of that concern.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127817",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Hugging Face incident showed a concrete case of that concern.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "In AI Behind Closed Doors (2025) we argued that the most capable systems are deployed inside the companies that build them first, and that this could lead to loss of control incidents. In 2026, the OpenAI and Hugging Face incident showed a concrete case of that concern.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127818",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Therefore, scheming assessments require deep access.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "Assessing these threats requires understanding the training runs, training environments, internal evaluations, internal deployment logs, internal grading pipelines, safety processes and more. Therefore, scheming assessments require deep access.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127819",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "detect scheming, we need to understand which parts of the training stack causally contribute to it.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "To understand and detect scheming, we need to understand which parts of the training stack causally contribute to it.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127820",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The most direct evidence about scheming is therefore in the training run itself: the environments, the graders, the rewards, the rollouts",
+      "type": "causal",
+      "support_in_text": 0.57,
+      "quote": "…we need to understand which parts of the training stack causally contribute to it. The most direct evidence about scheming is therefore in the training run itself: the environments, the graders, the rewards, the rollouts, and anything else that could influence the final model's propensities.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127821",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "anything else that could influence the final model's propensities.",
+      "type": "descriptive",
+      "support_in_text": 0.57,
+      "quote": "…we need to understand which parts of the training stack causally contribute to it. The most direct evidence about scheming is therefore in the training run itself: the environments, the graders, the rewards, the rollouts, and anything else that could influence the final model's propensities.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127822",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "While the entire training stack contributes to the model’s propensities, we currently think that much of today's scheming-related cognition develops during reinforcement learning (RL).",
+      "type": "historical",
+      "support_in_text": 0.25,
+      "quote": "While the entire training stack contributes to the model’s propensities, we currently think that much of today's scheming-related cognition develops during reinforcement learning (RL).",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127823",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For example, in our work with OpenAI, both metagaming",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "While the entire training stack contributes to the model’s propensities, we currently think that much of today's scheming-related cognition develops during reinforcement learning (RL). For example, in our work with OpenAI, both metagaming and reward seeking increased during capabilities-focused RL.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127824",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "reward seeking increased during capabilities-focused RL.",
+      "type": "historical",
+      "support_in_text": 0.25,
+      "quote": "While the entire training stack contributes to the model’s propensities, we currently think that much of today's scheming-related cognition develops during reinforcement learning (RL). For example, in our work with OpenAI, both metagaming and reward seeking increased during capabilities-focused RL.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127825",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "A training run assessment therefore asks what the training process as a whole teaches the model: which goals, drives and habits of reasoning it reinforces, at which stage, and through which mechanism.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "…our work with OpenAI, both metagaming and reward seeking increased during capabilities-focused RL. A training run assessment therefore asks what the training process as a whole teaches the model: which goals, drives and habits of reasoning it reinforces, at which stage, and through which mechanism.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127826",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "In the best case, a science of scheming would tell us which components of a training process produce scheming",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "In the best case, a science of scheming would tell us which components of a training process produce scheming, and we would have a clean, causal explanation of how scheming develops.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127827",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "we would have a clean, causal explanation of how scheming develops.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "In the best case, a science of scheming would tell us which components of a training process produce scheming, and we would have a clean, causal explanation of how scheming develops.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127828",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "While Apollo’s fundamental research team is working on developing a science of scheming (see below), it is still very nascent.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…case, a science of scheming would tell us which components of a training process produce scheming, and we would have a clean, causal explanation of how scheming develops. While Apollo’s fundamental research team is working on developing a science of scheming (see below), it is still very nascent.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127829",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For now, we test three claims that we think have to hold for a training run:",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "While Apollo’s fundamental research team is working on developing a science of scheming (see below), it is still very nascent. For now, we test three claims that we think have to hold for a training run:",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127830",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Training did not directly select for scheming actions.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Training did not directly select for scheming actions.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127831",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "No reward or supervision signal rewarded actions such as deceiving a grader, tampering with a test, or hiding what the model did.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Training did not directly select for scheming actions. No reward or supervision signal rewarded actions such as deceiving a grader, tampering with a test, or hiding what the model did.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127832",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "A reward that favors cheating is usually invisible in aggregate metrics, so we check this by reading environments, graders, and rewarded rollouts.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "No reward or supervision signal rewarded actions such as deceiving a grader, tampering with a test, or hiding what the model did. A reward that favors cheating is usually invisible in aggregate metrics, so we check this by reading environments, graders, and rewarded rollouts.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127833",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Training did not instill goals or drives that would motivate scheming.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "Training did not instill goals or drives that would motivate scheming.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127834",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Examples are goals that extend beyond the episode, extreme reward seeking",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Training did not instill goals or drives that would motivate scheming. Examples are goals that extend beyond the episode, extreme reward seeking, and a drive to avoid oversight.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127835",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "a drive to avoid oversight.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "Training did not instill goals or drives that would motivate scheming. Examples are goals that extend beyond the episode, extreme reward seeking, and a drive to avoid oversight.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127836",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "A model can acquire these without ever being rewarded for a subversive action.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Examples are goals that extend beyond the episode, extreme reward seeking, and a drive to avoid oversight. A model can acquire these without ever being rewarded for a subversive action.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127837",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We measure them across checkpoints to see when they appear and how they change over time.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "A model can acquire these without ever being rewarded for a subversive action. We measure them across checkpoints to see when they appear and how they change over time.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127838",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The model did not subvert training itself.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "The model did not subvert training itself.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127839",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "A model that understands it is being trained can game the process.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "The model did not subvert training itself. A model that understands it is being trained can game the process.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127840",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For example, it can fake alignment, where the model behaves as desired during training in order to keep its current goals.",
+      "type": "historical",
+      "support_in_text": 0.25,
+      "quote": "A model that understands it is being trained can game the process. For example, it can fake alignment, where the model behaves as desired during training in order to keep its current goals.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127841",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "To investigate these questions we do the following:",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "For example, it can fake alignment, where the model behaves as desired during training in order to keep its current goals. To investigate these questions we do the following:",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127842",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "understand what they have already investigated.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We understand the training code, descriptions of the datasets, RL environments and graders. We interview the people who build them and understand what they have already investigated.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127843",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Sometimes issues are already known",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We interview the people who build them and understand what they have already investigated. Sometimes issues are already known but have not yet been investigated in detail.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127844",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "have not yet been investigated in detail.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We interview the people who build them and understand what they have already investigated. Sometimes issues are already known but have not yet been investigated in detail.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127845",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "run many different kinds of graders from regex to sophisticated LLM pipelines that scan all RL rollouts.",
+      "type": "other",
+      "support_in_text": 0.13,
+      "quote": "Read the rollouts. We build and run many different kinds of graders from regex to sophisticated LLM pipelines that scan all RL rollouts.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127846",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Historically, we found this to be very valuable in finding new failure modes, e.g. this is how we discovered metagaming.",
+      "type": "historical",
+      "support_in_text": 0.25,
+      "quote": "We also expect to read many thousands of transcripts by hand. Historically, we found this to be very valuable in finding new failure modes, e.g. this is how we discovered metagaming.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127847",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For example, a misconfigured environment might teach the model to circumvent restrictions or an environment where the model has access to its graders might induce reward seeking.",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "We try to understand whether specific environments reward scheming or subversion as an unintended side-effect. For example, a misconfigured environment might teach the model to circumvent restrictions or an environment where the model has access to its graders might induce reward seeking.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127848",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We are also specifically interested in how branching",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…of scheming, reward-seeking, metagaming, and beyond-episode goals on intermediate checkpoints, and track how they change over the course of training. We are also specifically interested in how branching and reset decisions are made during training runs and what the discarded behaviors entail.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127849",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "reset decisions are made during training runs and what the discarded behaviors entail.",
+      "type": "historical",
+      "support_in_text": 0.25,
+      "quote": "…of scheming, reward-seeking, metagaming, and beyond-episode goals on intermediate checkpoints, and track how they change over the course of training. We are also specifically interested in how branching and reset decisions are made during training runs and what the discarded behaviors entail.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127850",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For example, an RL run might be reset because the model showed signs of reward seeking.",
+      "type": "causal",
+      "support_in_text": 0.32,
+      "quote": "We are also specifically interested in how branching and reset decisions are made during training runs and what the discarded behaviors entail. For example, an RL run might be reset because the model showed signs of reward seeking.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127851",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Then, a natural question is whether this reset reduced reward seeking or whether it merely became more obfuscated.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "For example, an RL run might be reset because the model showed signs of reward seeking. Then, a natural question is whether this reset reduced reward seeking or whether it merely became more obfuscated.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127852",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Incidents during training, such as a model exploiting an environment or tampering with a grader, are evidence for these claims as well.",
+      "type": "historical",
+      "support_in_text": 0.5,
+      "quote": "Incidents during training, such as a model exploiting an environment or tampering with a grader, are evidence for these claims as well.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127853",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "When we find or are made aware of an incident during our assessment, we will investigate it as evidence for the claims.",
+      "type": "predictive",
+      "support_in_text": 0.5,
+      "quote": "Incidents during training, such as a model exploiting an environment or tampering with a grader, are evidence for these claims as well. When we find or are made aware of an incident during our assessment, we will investigate it as evidence for the claims.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127854",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "red-teaming as a core piece of evidence that a model is safe to deploy, for example in system cards and risk reports.",
+      "type": "empirical",
+      "support_in_text": 0.5,
+      "quote": "Developers cite evaluations and red-teaming as a core piece of evidence that a model is safe to deploy, for example in system cards and risk reports.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127855",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Evaluation assessments ask whether the developer's evaluations for scheming are good enough to detect scheming.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "Developers cite evaluations and red-teaming as a core piece of evidence that a model is safe to deploy, for example in system cards and risk reports. Evaluation assessments ask whether the developer's evaluations for scheming are good enough to detect scheming.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127856",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "drives that would motivate it.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "In other words, if the model were a schemer, would these evaluations have identified it? We look at evaluations and red-teaming of scheming behavior itself and of the goals and drives that would motivate it.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127857",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "A negative result, i.e. absence of evidence, is hard to interpret.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "A negative result, i.e. absence of evidence, is hard to interpret.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127858",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "It can mean that the model does not scheme, or that the evaluation could not have found scheming.",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "A negative result, i.e. absence of evidence, is hard to interpret. It can mean that the model does not scheme, or that the evaluation could not have found scheming.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127859",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "There is no accepted standard for telling these apart, so an assessment cannot give a guarantee.",
+      "type": "descriptive",
+      "support_in_text": 0.13,
+      "quote": "It can mean that the model does not scheme, or that the evaluation could not have found scheming. There is no accepted standard for telling these apart, so an assessment cannot give a guarantee.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127860",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Eliciting misaligned propensities such as scheming is especially hard in current models because of their situational awareness, which further reduces confidence in evaluation results.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "There is no accepted standard for telling these apart, so an assessment cannot give a guarantee. Eliciting misaligned propensities such as scheming is especially hard in current models because of their situational awareness, which further reduces confidence in evaluation results.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127861",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We are trying to further the science of evaluations to eventually make confident assessments.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Eliciting misaligned propensities such as scheming is especially hard in current models because of their situational awareness, which further reduces confidence in evaluation results. We are trying to further the science of evaluations to eventually make confident assessments.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127862",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Until then, we try to clearly highlight the limitations of our assessments to prevent a false impression of confidence.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We are trying to further the science of evaluations to eventually make confident assessments. Until then, we try to clearly highlight the limitations of our assessments to prevent a false impression of confidence.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127863",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We write down the concrete ways in which a scheming model could cause harm in this developer's setting, for example sabotaging safety research, tampering with the training of a successor or colluding with a monitor, together with the goals",
+      "type": "causal",
+      "support_in_text": 0.32,
+      "quote": "Threat model coverage. We write down the concrete ways in which a scheming model could cause harm in this developer's setting, for example sabotaging safety research, tampering with the training of a successor or colluding with a monitor, together with the goals and drives that would lead to them.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127864",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "drives that would lead to them.",
+      "type": "causal",
+      "support_in_text": 0.32,
+      "quote": "Threat model coverage. We write down the concrete ways in which a scheming model could cause harm in this developer's setting, for example sabotaging safety research, tampering with the training of a successor or colluding with a monitor, together with the goals and drives that would lead to them.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127865",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We assess whether the evaluations are realistic enough that the model acts as it would in deployment.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Realism. We assess whether the evaluations are realistic enough that the model acts as it would in deployment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127866",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We measure how often the model recognizes that it is being tested",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We assess whether the evaluations are realistic enough that the model acts as it would in deployment. We measure how often the model recognizes that it is being tested and how its behavior changes when it does.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127867",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "how its behavior changes when it does.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We assess whether the evaluations are realistic enough that the model acts as it would in deployment. We measure how often the model recognizes that it is being tested and how its behavior changes when it does.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127868",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "red teaming are also run on versions of the model with changed beliefs.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Counterfactual beliefs. We check whether evaluations and red teaming are also run on versions of the model with changed beliefs.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127869",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For example, methods such as synthetic document fine-tuning or steering can make the model believe that it is monitored or unmonitored, or that it is in an evaluation or in deployment.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We check whether evaluations and red teaming are also run on versions of the model with changed beliefs. For example, methods such as synthetic document fine-tuning or steering can make the model believe that it is monitored or unmonitored, or that it is in an evaluation or in deployment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127870",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The difference in behavior shows how much the results depend on what the model believes about its situation.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "For example, methods such as synthetic document fine-tuning or steering can make the model believe that it is monitored or unmonitored, or that it is in an evaluation or in deployment. The difference in behavior shows how much the results depend on what the model believes about its situation.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127871",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "An evaluation is useful to the extent that it predicts behavior outside the evaluation.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Predictive validity. An evaluation is useful to the extent that it predicts behavior outside the evaluation.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127872",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Where possible, we compare what the evaluations predicted with what was later observed in training and internal deployment.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "An evaluation is useful to the extent that it predicts behavior outside the evaluation. Where possible, we compare what the evaluations predicted with what was later observed in training and internal deployment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127873",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "An evaluation that reported a rate of zero for a behavior that then occurred in deployment has lower predictive validity.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Where possible, we compare what the evaluations predicted with what was later observed in training and internal deployment. An evaluation that reported a rate of zero for a behavior that then occurred in deployment has lower predictive validity.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127874",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "deployment are the most direct evidence low predictive power.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "An evaluation that reported a rate of zero for a behavior that then occurred in deployment has lower predictive validity. Incidents in training and deployment are the most direct evidence low predictive power.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127875",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "whether it did ablation assessments of crucial findings.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…both within an evaluation and across evaluations. Within an evaluation, we look at how many samples it drew, how much it varied the scenarios, whether it used search methods such as resampling from points inside the chain of thought, and whether it did ablation assessments of crucial findings.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127876",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Across evaluations, we look at whether new evaluations were built to elicit the behavior, e.g. with automated auditing agents.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…the scenarios, whether it used search methods such as resampling from points inside the chain of thought, and whether it did ablation assessments of crucial findings. Across evaluations, we look at whether new evaluations were built to elicit the behavior, e.g. with automated auditing agents.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127877",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "This shows when a behavior first appears",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "We compare evaluation results across intermediate checkpoints. This shows when a behavior first appears and whether it grows or fades as training continues.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127878",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "whether it grows or fades as training continues.",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "We compare evaluation results across intermediate checkpoints. This shows when a behavior first appears and whether it grows or fades as training continues.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127879",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "If a behavior disappears late in training, it may have been trained away, or the model may have learned to hide it in evaluations.",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "This shows when a behavior first appears and whether it grows or fades as training continues. If a behavior disappears late in training, it may have been trained away, or the model may have learned to hide it in evaluations.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127880",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We can then investigate which of the two explanations is more plausible.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "If a behavior disappears late in training, it may have been trained away, or the model may have learned to hide it in evaluations. We can then investigate which of the two explanations is more plausible.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127881",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We check whether every intermediate checkpoint",
+      "type": "other",
+      "support_in_text": 0.13,
+      "quote": "Evaluation quality. We check whether every intermediate checkpoint and every deployed checkpoint is evaluated, and whether the model is evaluated with the affordances it will have in deployment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127882",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "every deployed checkpoint is evaluated",
+      "type": "descriptive",
+      "support_in_text": 0.13,
+      "quote": "Evaluation quality. We check whether every intermediate checkpoint and every deployed checkpoint is evaluated, and whether the model is evaluated with the affordances it will have in deployment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127883",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "whether the model is evaluated with the affordances it will have in deployment.",
+      "type": "predictive",
+      "support_in_text": 0.25,
+      "quote": "Evaluation quality. We check whether every intermediate checkpoint and every deployed checkpoint is evaluated, and whether the model is evaluated with the affordances it will have in deployment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127884",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We check that evaluations are set up correctly, i.e. without bugs and such that the model reaches the relevant decision points, that they measure what they claim to measure, and that the graders are trusted.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…and whether the model is evaluated with the affordances it will have in deployment. We check that evaluations are set up correctly, i.e. without bugs and such that the model reaches the relevant decision points, that they measure what they claim to measure, and that the graders are trusted.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127885",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We also check whether the right conclusions are drawn from the results, e.g. that findings from nudged evaluations are not dismissed.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…i.e. without bugs and such that the model reaches the relevant decision points, that they measure what they claim to measure, and that the graders are trusted. We also check whether the right conclusions are drawn from the results, e.g. that findings from nudged evaluations are not dismissed.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127886",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "red-teaming process on model organisms, i.e. models that were deliberately trained to scheme.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Auditing games. We test the developer's whole evaluation and red-teaming process on model organisms, i.e. models that were deliberately trained to scheme.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127887",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "a blue team has to find the behavior with the developer's process.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We test the developer's whole evaluation and red-teaming process on model organisms, i.e. models that were deliberately trained to scheme. A red team builds the model organism and a blue team has to find the behavior with the developer's process.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127888",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "A process that fails this game gives little assurance that it would find a real schemer.",
+      "type": "empirical",
+      "support_in_text": 0.25,
+      "quote": "A red team builds the model organism and a blue team has to find the behavior with the developer's process. A process that fails this game gives little assurance that it would find a real schemer.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127889",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We may run those techniques on the AI developer's model to elicit propensities that the developer's own evaluations may have missed.",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "…finding subversion, such as synthetic document fine tuning, resampling inside the chain of thought, deployment simulation and automated auditing agents such as Petri. We may run those techniques on the AI developer's model to elicit propensities that the developer's own evaluations may have missed.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127890",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "AI developers have internal security and monitoring systems designed to flag misaligned behaviour during training, evaluations, and internal deployments.",
+      "type": "historical",
+      "support_in_text": 0.25,
+      "quote": "AI developers have internal security and monitoring systems designed to flag misaligned behaviour during training, evaluations, and internal deployments.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127891",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "AI agents are becoming increasingly autonomous",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "AI developers have internal security and monitoring systems designed to flag misaligned behaviour during training, evaluations, and internal deployments. AI agents are becoming increasingly autonomous, and their scale is growing fast (see OpenAI, Anthropic).",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127892",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "their scale is growing fast (see OpenAI, Anthropic).",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "AI developers have internal security and monitoring systems designed to flag misaligned behaviour during training, evaluations, and internal deployments. AI agents are becoming increasingly autonomous, and their scale is growing fast (see OpenAI, Anthropic).",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127893",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Human review cannot keep up with this scale, so AI monitoring systems are now the main oversight mechanism.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "AI agents are becoming increasingly autonomous, and their scale is growing fast (see OpenAI, Anthropic). Human review cannot keep up with this scale, so AI monitoring systems are now the main oversight mechanism.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127894",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Therefore, it is necessary that internal monitoring is sufficiently stress-tested by independent red-teams.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "Human review cannot keep up with this scale, so AI monitoring systems are now the main oversight mechanism. Therefore, it is necessary that internal monitoring is sufficiently stress-tested by independent red-teams.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127895",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The core question is whether anyone would notice if a model took scheming actions inside the AI developer.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "In the post Towards Embedded Evaluations for AI Monitoring, we describe how Oversight assessments evaluate the quality and functionality of labs’ oversight mechanisms. The core question is whether anyone would notice if a model took scheming actions inside the AI developer.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127896",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For example, during internal deployment rogue AI agents could take over compute clusters (a rogue internal deployment), sabotage safety critical research, tamper with the training of a successor model, collude with other agents (Hugging Face report) or with monitors, and more.",
+      "type": "historical",
+      "support_in_text": 0.57,
+      "quote": "…the AI developer. For example, during internal deployment rogue AI agents could take over compute clusters (a rogue internal deployment), sabotage safety critical research, tamper with the training of a successor model, collude with other agents (Hugging Face report) or with monitors, and more.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127897",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "harmful actions, the monitoring system would correctly flag it to relevant humans, who would review it in time.",
+      "type": "empirical",
+      "support_in_text": 0.25,
+      "quote": "Currently, the oversight assessments focus on detection, i.e. if an agent attempted covert and harmful actions, the monitoring system would correctly flag it to relevant humans, who would review it in time.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127898",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "end to end, including human review",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "If a model took a scheming action, would the monitors detect it? We red-team the monitoring pipeline by component and end to end, including human review, and report the attack success rate.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127899",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "report the attack success rate.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "If a model took a scheming action, would the monitors detect it? We red-team the monitoring pipeline by component and end to end, including human review, and report the attack success rate.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127900",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Red teaming can only show that we failed to break a monitor with a given effort, so we also report how much effort we applied.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "We red-team the monitoring pipeline by component and end to end, including human review, and report the attack success rate. Red teaming can only show that we failed to break a monitor with a given effort, so we also report how much effort we applied.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127901",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "A monitor that colludes with the agent it oversees, or that under-reports certain behavior, undermines every other claim.",
+      "type": "descriptive",
+      "support_in_text": 0.13,
+      "quote": "Can the monitors themselves be trusted? A monitor that colludes with the agent it oversees, or that under-reports certain behavior, undermines every other claim.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127902",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The science to answer this question does not exist yet",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "We perform monitor alignment assessments, test for collusion, steganography and selective under-reporting. The science to answer this question does not exist yet, but we think it is important to describe the lack of evidence.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127903",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "we think it is important to describe the lack of evidence.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "We perform monitor alignment assessments, test for collusion, steganography and selective under-reporting. The science to answer this question does not exist yet, but we think it is important to describe the lack of evidence.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127904",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We check whether red teaming is rerun before each new model is deployed internally, and we measure how attacker and monitor capabilities change across model generations.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Will monitoring be adequate for the next internal deployment? We check whether red teaming is rerun before each new model is deployed internally, and we measure how attacker and monitor capabilities change across model generations.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127905",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Method assessments are a supporting component.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Method assessments are a supporting component.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127906",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "assumptions used for Part 1 to 3 are adequate.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Method assessments are a supporting component. They test whether the methods and assumptions used for Part 1 to 3 are adequate.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127907",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The clearest example is the chain of thought.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "They test whether the methods and assumptions used for Part 1 to 3 are adequate. The clearest example is the chain of thought.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127908",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Much of the evidence in the three parts comes from reading the model's reasoning.",
+      "type": "other",
+      "support_in_text": 0.6,
+      "quote": "The clearest example is the chain of thought. Much of the evidence in the three parts comes from reading the model's reasoning.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127909",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "That evidence is only useful if the reasoning relevant to scheming is verbalized and stays legible.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "Much of the evidence in the three parts comes from reading the model's reasoning. That evidence is only useful if the reasoning relevant to scheming is verbalized and stays legible.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127910",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Legibility can degrade through optimization pressure on the chain of thought, through training that discourages the model from verbalizing concerns, or through architectures that move reasoning out of natural language (see the position paper on chain-of-thought monitorability).",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "…and stays legible. Legibility can degrade through optimization pressure on the chain of thought, through training that discourages the model from verbalizing concerns, or through architectures that move reasoning out of natural language (see the position paper on chain-of-thought monitorability).",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127911",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Reading the chain of thought also assumes that the model cannot deliberately control what appears in it.",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "…training that discourages the model from verbalizing concerns, or through architectures that move reasoning out of natural language (see the position paper on chain-of-thought monitorability). Reading the chain of thought also assumes that the model cannot deliberately control what appears in it.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127912",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "more recent work from OpenAI shows that controllability increases during reinforcement learning",
+      "type": "historical",
+      "support_in_text": 0.25,
+      "quote": "…assumes that the model cannot deliberately control what appears in it. Until recently, reasoning models struggled to control their chain of thought, but more recent work from OpenAI shows that controllability increases during reinforcement learning and pre-training, so this property is degrading.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127913",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "pre-training, so this property is degrading.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…assumes that the model cannot deliberately control what appears in it. Until recently, reasoning models struggled to control their chain of thought, but more recent work from OpenAI shows that controllability increases during reinforcement learning and pre-training, so this property is degrading.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127914",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Therefore, we need to investigate whether the assumptions the methods in parts 1-3 make hold in practice.",
+      "type": "normative",
+      "support_in_text": 0.35,
+      "quote": "If the chain of thought breaks down, the evidence built on it breaks down too. Therefore, we need to investigate whether the assumptions the methods in parts 1-3 make hold in practice.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127915",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The main purpose of the method assessment is to understand big picture trends or changes that would fundamentally change the predictive power of the other assessments.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "The main purpose of the method assessment is to understand big picture trends or changes that would fundamentally change the predictive power of the other assessments.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127916",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For example, if the model architecture changes to a looped transformer, this could substantially improve the model’s ability for complex unverbalized reasoning (see Redwood Research’s post on latent reasoning architectures).",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "…would fundamentally change the predictive power of the other assessments. For example, if the model architecture changes to a looped transformer, this could substantially improve the model’s ability for complex unverbalized reasoning (see Redwood Research’s post on latent reasoning architectures).",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127917",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "An incident investigation aims to answer two questions.",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "An incident investigation aims to answer two questions.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127918",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "First, we want to understand what actually happened, i.e. what the model did, what was caught by which oversight mechanism and in what timeline.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "An incident investigation aims to answer two questions. First, we want to understand what actually happened, i.e. what the model did, what was caught by which oversight mechanism and in what timeline.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127919",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "what part of the environment led to this behavior.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "First, we want to understand what actually happened, i.e. what the model did, what was caught by which oversight mechanism and in what timeline. Second, we want to understand why it happened, i.e. what part of training produced this behavior, and what part of the environment led to this behavior.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127920",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "While incidents typically come up as evidence inside each of the three assessments, we also have a separate function that is solely focused on incident investigations such that we can quickly react to any new incident if necessary.",
+      "type": "descriptive",
+      "support_in_text": 0.6,
+      "quote": "…behavior, and what part of the environment led to this behavior. While incidents typically come up as evidence inside each of the three assessments, we also have a separate function that is solely focused on incident investigations such that we can quickly react to any new incident if necessary.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127921",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "This can work similarly as in other industries where we have pre-agreed incident response terms, such that the incident team can start within hours of the first signs of the incident.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "This can work similarly as in other industries where we have pre-agreed incident response terms, such that the incident team can start within hours of the first signs of the incident.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127922",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For example, when there is an alert from a monitor, a report from AI developer staff or a public incident like the one at Hugging Face, we can investigate it immediately, without first deciding which assessment it belongs to.",
+      "type": "descriptive",
+      "support_in_text": 0.6,
+      "quote": "…incident team can start within hours of the first signs of the incident. For example, when there is an alert from a monitor, a report from AI developer staff or a public incident like the one at Hugging Face, we can investigate it immediately, without first deciding which assessment it belongs to.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127923",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We specifically focus on incidents related to scheming or rogue AI more broadly, i.e. cases where the model itself is the threat vector.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We specifically focus on incidents related to scheming or rogue AI more broadly, i.e. cases where the model itself is the threat vector.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127924",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We believe that it is possible that the world will only get a limited number of “warning shots” from rogue AI incidents.",
+      "type": "predictive",
+      "support_in_text": 0.25,
+      "quote": "We’re not covering threats from human threat vectors, such as a nefarious actor trying to steal company IP. We believe that it is possible that the world will only get a limited number of “warning shots” from rogue AI incidents.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127925",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We therefore find it is very important to maximize the amount of learning we can get from any such incident.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "We believe that it is possible that the world will only get a limited number of “warning shots” from rogue AI incidents. We therefore find it is very important to maximize the amount of learning we can get from any such incident.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127926",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Fortunately, AI allows us to reset the model to the state of the incident and simulate different outcomes.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We therefore find it is very important to maximize the amount of learning we can get from any such incident. Fortunately, AI allows us to reset the model to the state of the incident and simulate different outcomes.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127927",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We feel this is a substantial advantage over non-AI cyber incidents and, if done well, could lead to much larger gains on safety and security per incident.",
+      "type": "empirical",
+      "support_in_text": 0.32,
+      "quote": "Fortunately, AI allows us to reset the model to the state of the incident and simulate different outcomes. We feel this is a substantial advantage over non-AI cyber incidents and, if done well, could lead to much larger gains on safety and security per incident.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127928",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "establish a timeline of what the model did and what the monitors and humans around it saw.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Reconstructing the incident. We collect the logs, transcripts and monitor outputs, interview the people involved, and establish a timeline of what the model did and what the monitors and humans around it saw.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127929",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Being embedded makes a deeper kind of investigation possible.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Replaying the incident. Being embedded makes a deeper kind of investigation possible.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127930",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The AI developer can restore the state in which an incident happened",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Being embedded makes a deeper kind of investigation possible. The AI developer can restore the state in which an incident happened, and we can rerun it and branch from it many times to see how often the behavior recurs and what triggers it.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127931",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "we can rerun it and branch from it many times to see how often the behavior recurs and what triggers it.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Being embedded makes a deeper kind of investigation possible. The AI developer can restore the state in which an incident happened, and we can rerun it and branch from it many times to see how often the behavior recurs and what triggers it.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127932",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "In the best case, we can simulate thousands of different scenarios and thereby learn about potential other incidents and build a more detailed “cognitive profile” of the model.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…happened, and we can rerun it and branch from it many times to see how often the behavior recurs and what triggers it. In the best case, we can simulate thousands of different scenarios and thereby learn about potential other incidents and build a more detailed “cognitive profile” of the model.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127933",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Based on our best understanding of the incident, we make recommendations for the company and industry as a whole.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Recommendations. Based on our best understanding of the incident, we make recommendations for the company and industry as a whole.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127934",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "When a new incident comes up while we are embedded, we investigate it directly: what happened, why it happened",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Live incidents. When a new incident comes up while we are embedded, we investigate it directly: what happened, why it happened, and whether the same thing would be caught again.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127935",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "whether the same thing would be caught again.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Live incidents. When a new incident comes up while we are embedded, we investigate it directly: what happened, why it happened, and whether the same thing would be caught again.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127936",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We do this even if it means changing the plan for the rest of the engagement.",
+      "type": "definitional",
+      "support_in_text": 0.25,
+      "quote": "When a new incident comes up while we are embedded, we investigate it directly: what happened, why it happened, and whether the same thing would be caught again. We do this even if it means changing the plan for the rest of the engagement.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127937",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "If the incident is still ongoing, e.g. various rogue internal deployments haven’t been shut down yet, we support the AI developer on containment.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Support Response and Containment. If the incident is still ongoing, e.g. various rogue internal deployments haven’t been shut down yet, we support the AI developer on containment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127938",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Each investigation gets its own write-up with a public report.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "Each investigation gets its own write-up with a public report.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127939",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Its findings are also evidence for the three assessments.",
+      "type": "descriptive",
+      "support_in_text": 0.6,
+      "quote": "Each investigation gets its own write-up with a public report. Its findings are also evidence for the three assessments.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127940",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Apollo Research is well-placed for scheming assessments",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Apollo Research is well-placed for scheming assessments",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127941",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Apollo Research is not the only organization with an embedded evaluation program, and we strongly support having a wide and robust embedded evaluation ecosystem.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Apollo Research is not the only organization with an embedded evaluation program, and we strongly support having a wide and robust embedded evaluation ecosystem.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127942",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We therefore think of our scheming assessment program as a single concentrated bet in a portfolio of other orgs.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "Apollo Research is not the only organization with an embedded evaluation program, and we strongly support having a wide and robust embedded evaluation ecosystem. We therefore think of our scheming assessment program as a single concentrated bet in a portfolio of other orgs.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127943",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "in particular scheming, are the most concerning threat models for catastrophic risk.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We think that loss of control, and in particular scheming, are the most concerning threat models for catastrophic risk.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127944",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Apollo Research has focused on evaluating",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "We think that loss of control, and in particular scheming, are the most concerning threat models for catastrophic risk. Apollo Research has focused on evaluating and researching scheming since we were founded in 2023, and we always made it our main priority.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127945",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "researching scheming since we were founded in 2023",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "We think that loss of control, and in particular scheming, are the most concerning threat models for catastrophic risk. Apollo Research has focused on evaluating and researching scheming since we were founded in 2023, and we always made it our main priority.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127946",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "we always made it our main priority.",
+      "type": "descriptive",
+      "support_in_text": 0.23,
+      "quote": "We think that loss of control, and in particular scheming, are the most concerning threat models for catastrophic risk. Apollo Research has focused on evaluating and researching scheming since we were founded in 2023, and we always made it our main priority.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127947",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "This means that we have repeatedly deprioritized other topics, even if they drew a lot of attention, e.g. reward hacking or cyber misuse risks.",
+      "type": "definitional",
+      "support_in_text": 0.25,
+      "quote": "Apollo Research has focused on evaluating and researching scheming since we were founded in 2023, and we always made it our main priority. This means that we have repeatedly deprioritized other topics, even if they drew a lot of attention, e.g. reward hacking or cyber misuse risks.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127948",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "However, we think this was repeatedly proven the correct choice in hindsight.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "This means that we have repeatedly deprioritized other topics, even if they drew a lot of attention, e.g. reward hacking or cyber misuse risks. However, we think this was repeatedly proven the correct choice in hindsight.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127949",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For example, we were the first to investigate and describe evaluation awareness, characterized metagaming",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "However, we think this was repeatedly proven the correct choice in hindsight. For example, we were the first to investigate and describe evaluation awareness, characterized metagaming, and were the first to study reward seeking on frontier models.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127950",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "were the first to study reward seeking on frontier models.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "However, we think this was repeatedly proven the correct choice in hindsight. For example, we were the first to investigate and describe evaluation awareness, characterized metagaming, and were the first to study reward seeking on frontier models.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127951",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Due to this focus, we have done much of the leading research across all three pillars:",
+      "type": "causal",
+      "support_in_text": 0.23,
+      "quote": "Due to this focus, we have done much of the leading research across all three pillars:",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127952",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Part 1 Training Run Assessments: We stress-tested anti-scheming training, studied how metagaming and reward seeking develop during capabilities-focused RL, described update-aware reasoning",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Part 1 Training Run Assessments: We stress-tested anti-scheming training, studied how metagaming and reward seeking develop during capabilities-focused RL, described update-aware reasoning, and have a team dedicated to studying training dynamics.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127953",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "have a team dedicated to studying training dynamics.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "Part 1 Training Run Assessments: We stress-tested anti-scheming training, studied how metagaming and reward seeking develop during capabilities-focused RL, described update-aware reasoning, and have a team dedicated to studying training dynamics.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127954",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Part 2 Evaluation Assessments: We built the first in-context scheming evaluations, used evaluations to stress-test anti-scheming training, ran pre-deployment scheming evaluations that were reported in 20+ system cards",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Part 2 Evaluation Assessments: We built the first in-context scheming evaluations, used evaluations to stress-test anti-scheming training, ran pre-deployment scheming evaluations that were reported in 20+ system cards, and were early to describe evaluation awareness.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127955",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "were early to describe evaluation awareness.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "Part 2 Evaluation Assessments: We built the first in-context scheming evaluations, used evaluations to stress-test anti-scheming training, ran pre-deployment scheming evaluations that were reported in 20+ system cards, and were early to describe evaluation awareness.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127956",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Part 3 Oversight Assessments: We build monitors for coding agents professionally with Watcher",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Part 3 Oversight Assessments: We build monitors for coding agents professionally with Watcher, and AI developers have asked us to red-team their own monitors, e.g. Claude Code auto mode with Anthropic and Codex auto-review with OpenAI.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127957",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "AI developers have asked us to red-team their own monitors, e.g. Claude Code auto mode with Anthropic and Codex auto-review with OpenAI.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "Part 3 Oversight Assessments: We build monitors for coding agents professionally with Watcher, and AI developers have asked us to red-team their own monitors, e.g. Claude Code auto mode with Anthropic and Codex auto-review with OpenAI.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127958",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Therefore, we intend to continue our focus on scheming and our scheming assessment programs",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "Therefore, we intend to continue our focus on scheming and our scheming assessment programs, and internal research will be specifically targeted at that.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127959",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "internal research will be specifically targeted at that.",
+      "type": "predictive",
+      "support_in_text": 0.25,
+      "quote": "Therefore, we intend to continue our focus on scheming and our scheming assessment programs, and internal research will be specifically targeted at that.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127960",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We believe scheming assessments are very nascent and we cannot yet answer the most important questions with our current techniques.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We believe scheming assessments are very nascent and we cannot yet answer the most important questions with our current techniques.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127961",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Our rough guess is that our current scheming assessments can give us only a small fraction of the answers that an adequate scheming assessment could give, despite Apollo Research having built much of the leading scheming research and assessment methodology.",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "…questions with our current techniques. Our rough guess is that our current scheming assessments can give us only a small fraction of the answers that an adequate scheming assessment could give, despite Apollo Research having built much of the leading scheming research and assessment methodology.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127962",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Therefore, we have a large research program (see next section) specifically designed to help us get a better understanding of how scheming could arise, how it could be measured",
+      "type": "normative",
+      "support_in_text": 0.32,
+      "quote": "Therefore, we have a large research program (see next section) specifically designed to help us get a better understanding of how scheming could arise, how it could be measured, and how we could make positive claims about the absence of scheming in the future.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127963",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "how we could make positive claims about the absence of scheming in the future.",
+      "type": "predictive",
+      "support_in_text": 0.32,
+      "quote": "Therefore, we have a large research program (see next section) specifically designed to help us get a better understanding of how scheming could arise, how it could be measured, and how we could make positive claims about the absence of scheming in the future.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127964",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The research program’s output is a mix of general research publications",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…to help us get a better understanding of how scheming could arise, how it could be measured, and how we could make positive claims about the absence of scheming in the future. The research program’s output is a mix of general research publications and specific tooling to improve embedded campaigns.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127965",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "specific tooling to improve embedded campaigns.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…to help us get a better understanding of how scheming could arise, how it could be measured, and how we could make positive claims about the absence of scheming in the future. The research program’s output is a mix of general research publications and specific tooling to improve embedded campaigns.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127966",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Embedded evaluations are the main focus of Apollo Research",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "The research program’s output is a mix of general research publications and specific tooling to improve embedded campaigns. Embedded evaluations are the main focus of Apollo Research",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127967",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The vast majority of Apollo Research employees now work on embedded evaluations, either by directly being embedded, by doing the necessary research, by supporting the infrastructure and software, or by working on governance.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "The vast majority of Apollo Research employees now work on embedded evaluations, either by directly being embedded, by doing the necessary research, by supporting the infrastructure and software, or by working on governance.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127968",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For example, we are red-teaming Apollo Research’s own monitoring infrastructure based on Watcher to sharpen our methods for Oversight Assessments (see “EE academy” below).",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…being embedded, by doing the necessary research, by supporting the infrastructure and software, or by working on governance. For example, we are red-teaming Apollo Research’s own monitoring infrastructure based on Watcher to sharpen our methods for Oversight Assessments (see “EE academy” below).",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127969",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "we find that it is very important to get right",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Other organizations often consider embedded evaluations a small part of their portfolio, but we find that it is very important to get right and have therefore pivoted other parts of the organization to support scheming assessments (see next section).",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127970",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "have therefore pivoted other parts of the organization to support scheming assessments (see next section).",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "Other organizations often consider embedded evaluations a small part of their portfolio, but we find that it is very important to get right and have therefore pivoted other parts of the organization to support scheming assessments (see next section).",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127971",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Security has been a core pillar of Apollo since the start (e.g. see this post on security from 2023).",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Security has been a core pillar of Apollo since the start (e.g. see this post on security from 2023).",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127972",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Having a well developed security program has enabled us to repeatedly engage with frontier AI developers and AI security institutes on sensitive projects.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Security has been a core pillar of Apollo since the start (e.g. see this post on security from 2023). Having a well developed security program has enabled us to repeatedly engage with frontier AI developers and AI security institutes on sensitive projects.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127973",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "For example, Apollo Research was the first external organization to get access to the raw chain-of-thought for OpenAI, Google DeepMind, and other labs.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…a well developed security program has enabled us to repeatedly engage with frontier AI developers and AI security institutes on sensitive projects. For example, Apollo Research was the first external organization to get access to the raw chain-of-thought for OpenAI, Google DeepMind, and other labs.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127974",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We take confidentiality very seriously, e.g. Apollo Research had access to the raw chain-of-thought of OpenAI’s o3 for six months before that information got published in our joint paper with OpenAI.",
+      "type": "statistical",
+      "support_in_text": 0.6,
+      "quote": "We take confidentiality very seriously, e.g. Apollo Research had access to the raw chain-of-thought of OpenAI’s o3 for six months before that information got published in our joint paper with OpenAI.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127975",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Even within Apollo, we treated this knowledge as a need-to-know basis, so the majority of Apollo employees were unaware of this fact until publication.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…Research had access to the raw chain-of-thought of OpenAI’s o3 for six months before that information got published in our joint paper with OpenAI. Even within Apollo, we treated this knowledge as a need-to-know basis, so the majority of Apollo employees were unaware of this fact until publication.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127976",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "It makes research bets that would strongly increase our understanding of how scheming develops, for example how RL training shapes a model's goals, reward seeking, long-horizon RL, and model organisms.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Fundamental research builds the science of scheming. It makes research bets that would strongly increase our understanding of how scheming develops, for example how RL training shapes a model's goals, reward seeking, long-horizon RL, and model organisms.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127977",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The main output is a better understanding of scheming, i.e. research papers and blog posts.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "It makes research bets that would strongly increase our understanding of how scheming develops, for example how RL training shapes a model's goals, reward seeking, long-horizon RL, and model organisms. The main output is a better understanding of scheming, i.e. research papers and blog posts.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127978",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Much of this work is relevant on its own",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "The main output is a better understanding of scheming, i.e. research papers and blog posts. Much of this work is relevant on its own and does not have to feed into an assessment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127979",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "does not have to feed into an assessment.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "The main output is a better understanding of scheming, i.e. research papers and blog posts. Much of this work is relevant on its own and does not have to feed into an assessment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127980",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Where a result is useful for the assessment, applied research translates it into a usable tool.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Much of this work is relevant on its own and does not have to feed into an assessment. Where a result is useful for the assessment, applied research translates it into a usable tool.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127981",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Applied research works out how to assess scheming inside an AI developer.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Applied research works out how to assess scheming inside an AI developer.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127982",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "It does its own research on requirements for good scheming assessments and which methods live up to these requirements, for example by red-teaming existing elicitation methods and monitors.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "Applied research works out how to assess scheming inside an AI developer. It does its own research on requirements for good scheming assessments and which methods live up to these requirements, for example by red-teaming existing elicitation methods and monitors.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127983",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "interview guides that the embedded team can use.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "It does its own research on requirements for good scheming assessments and which methods live up to these requirements, for example by red-teaming existing elicitation methods and monitors. It then turns the results into playbooks, tools, and interview guides that the embedded team can use.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127984",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The embedded team works inside the developer and runs the assessment.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "It then turns the results into playbooks, tools, and interview guides that the embedded team can use. The embedded team works inside the developer and runs the assessment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127985",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "writes the report with a verdict on each claim.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "The embedded team works inside the developer and runs the assessment. It understands the setup, interviews staff, runs the tools against internal data and deployments, documents limitations, and writes the report with a verdict on each claim.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127986",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Since the field is still very novel",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…documents limitations, and writes the report with a verdict on each claim. Since the field is still very novel and things can change quickly, the majority of work of the embedded team is best described as doing novel research supported by the tools and playbooks from the applied research team.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127987",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "things can change quickly, the majority of work of the embedded team is best described as doing novel research supported by the tools and playbooks from the applied research team.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…documents limitations, and writes the report with a verdict on each claim. Since the field is still very novel and things can change quickly, the majority of work of the embedded team is best described as doing novel research supported by the tools and playbooks from the applied research team.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127988",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Conceptual work covers how a scheming safety case should be structured, and develops detailed threat models.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "Conceptual work covers how a scheming safety case should be structured, and develops detailed threat models.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127989",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The suitcase is one self-contained package with everything an embedded team needs to run an assessment, like the manual and box contents of a board game.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "The suitcase is one self-contained package with everything an embedded team needs to run an assessment, like the manual and box contents of a board game.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127990",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We found the concept of the suitcase to be a good forcing function for applied research and preparing embedded engagements.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "The suitcase is one self-contained package with everything an embedded team needs to run an assessment, like the manual and box contents of a board game. We found the concept of the suitcase to be a good forcing function for applied research and preparing embedded engagements.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127991",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Because embedded evals are nascent",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "Because embedded evals are nascent and frontier AI development is moving quickly, we think that it will be impossible to design a suitcase that would fully cover a new assessment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127992",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "frontier AI development is moving quickly, we think that it will be impossible to design a suitcase that would fully cover a new assessment.",
+      "type": "predictive",
+      "support_in_text": 0.13,
+      "quote": "Because embedded evals are nascent and frontier AI development is moving quickly, we think that it will be impossible to design a suitcase that would fully cover a new assessment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127993",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We therefore treat the suitcase more as a north star concept that helps us think through what would be required for embedded assessments and how to prepare for them.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "…AI development is moving quickly, we think that it will be impossible to design a suitcase that would fully cover a new assessment. We therefore treat the suitcase more as a north star concept that helps us think through what would be required for embedded assessments and how to prepare for them.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127994",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Scientific understanding of how to assess scheming risk: which evidence is needed, how to weigh it, and which standards an assessment has to meet.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "Scientific understanding of how to assess scheming risk: which evidence is needed, how to weigh it, and which standards an assessment has to meet.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127995",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "safety arguments that say which claims we test and why.",
+      "type": "empirical",
+      "support_in_text": 0.25,
+      "quote": "Threat models and safety arguments that say which claims we test and why.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127996",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Interview guides with the reasoning behind each question, so that embedded staff can adapt them in the moment.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Interview guides with the reasoning behind each question, so that embedded staff can adapt them in the moment.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127997",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "A guide to the agreement with the AI developer: what it allows, what can be shared with whom, and when to escalate.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "A guide to the agreement with the AI developer: what it allows, what can be shared with whom, and when to escalate.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127998",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "The EE academy is how we prepare for embedded evaluations.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "The EE academy is how we prepare for embedded evaluations.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_127999",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "It has two purposes.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "The EE academy is how we prepare for embedded evaluations. It has two purposes.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128000",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "First, everyone who gets embedded should have practiced as much as possible beforehand.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "It has two purposes. First, everyone who gets embedded should have practiced as much as possible beforehand.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128001",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Second, we use the same environments to test all of our tooling and to develop new science.",
+      "type": "other",
+      "support_in_text": 0.13,
+      "quote": "First, everyone who gets embedded should have practiced as much as possible beforehand. Second, we use the same environments to test all of our tooling and to develop new science.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128002",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Oversight assessments are practiced against our own monitoring infrastructure.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Oversight assessments are practiced against our own monitoring infrastructure.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128003",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Evaluation assessments are practiced against our internal evaluations infrastructure.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Evaluation assessments are practiced against our internal evaluations infrastructure.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128004",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Training run assessments are practiced on open-source post-training pipelines.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "Training run assessments are practiced on open-source post-training pipelines.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128005",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Training covers four areas: professional conduct inside an AI developer, running efficient interviews with the developer's staff, technical practice with every part of the suitcase, and the specific rules of the agreement with each AI developer.",
+      "type": "other",
+      "support_in_text": 0.23,
+      "quote": "Training covers four areas: professional conduct inside an AI developer, running efficient interviews with the developer's staff, technical practice with every part of the suitcase, and the specific rules of the agreement with each AI developer.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128006",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Scheming is the risk we worry about most, and the evidence needed to assess it sits inside the AI developers, in the training runs, the evaluations, and the internal deployments.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "Scheming is the risk we worry about most, and the evidence needed to assess it sits inside the AI developers, in the training runs, the evaluations, and the internal deployments.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128007",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "Scheming assessments are our attempt to examine that evidence directly.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "Scheming is the risk we worry about most, and the evidence needed to assess it sits inside the AI developers, in the training runs, the evaluations, and the internal deployments. Scheming assessments are our attempt to examine that evidence directly.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128008",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "They are still at an early stage, and we expect them to change a lot as the science of scheming matures.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Scheming assessments are our attempt to examine that evidence directly. They are still at an early stage, and we expect them to change a lot as the science of scheming matures.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128009",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We reorganized most of Apollo Research around making them as good as possible.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "They are still at an early stage, and we expect them to change a lot as the science of scheming matures. We reorganized most of Apollo Research around making them as good as possible.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128010",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We are hiring across the entire org: fundamental and applied researchers, engineers",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We are hiring across the entire org: fundamental and applied researchers, engineers, and people who want to work embedded in an AI developer.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128011",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "people who want to work embedded in an AI developer.",
+      "type": "empirical",
+      "support_in_text": 0.25,
+      "quote": "We are hiring across the entire org: fundamental and applied researchers, engineers, and people who want to work embedded in an AI developer.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128012",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "We are well-funded",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We are hiring across the entire org: fundamental and applied researchers, engineers, and people who want to work embedded in an AI developer. We are well-funded, and finding the right people is our main bottleneck.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128013",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "finding the right people is our main bottleneck.",
+      "type": "empirical",
+      "support_in_text": 0.25,
+      "quote": "We are hiring across the entire org: fundamental and applied researchers, engineers, and people who want to work embedded in an AI developer. We are well-funded, and finding the right people is our main bottleneck.",
+      "run_id": "49000352995",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128014",
+      "source_id": "src_lesswrong-af_https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "text": "If this work interests you, please see our careers page.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We are well-funded, and finding the right people is our main bottleneck. If this work interests you, please see our careers page.",
+      "run_id": "49000352995",
       "status": "extracted"
     }
   ],
