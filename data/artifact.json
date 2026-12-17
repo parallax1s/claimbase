@@ -1,15 +1,15 @@
 {
-  "generated_run": "49807774882",
+  "generated_run": "50010089821",
   "counts": {
-    "sources": 2980,
-    "claims": 76863,
+    "sources": 3004,
+    "claims": 77071,
     "edges": 761,
     "pending_tasks": {
-      "identity": 5640,
-      "edge": 78759,
-      "refine": 12976,
-      "attach": 7271,
-      "extract": 824
+      "identity": 5651,
+      "edge": 79151,
+      "refine": 13056,
+      "attach": 7305,
+      "extract": 848
     }
   },
   "claims": [
@@ -1376342,6 +1376342,2086 @@
       "support_in_text": 0.65,
       "quote": "Comment on “Paul’s Research Agenda FAQ,” by Alex Zhu. LessWrong, July 1, 2018. https://www.lesswrong.com/posts/Djs38EWYZG8o7JMWY/paul-s-research-agenda-faq?commentId=79jM2ecef73zupPR4.",
       "run_id": "49807774882",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128984",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "As AI agents act autonomously on users' behalf, they must decide when to share user data without asking at every step.",
+      "type": "normative",
+      "support_in_text": 0.13,
+      "quote": "As AI agents act autonomously on users' behalf, they must decide when to share user data without asking at every step.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128985",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "We show that aggregate accuracy",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "A recent system automates these decisions and gates them by confidence, executing confident predictions and escalating the rest to a human, a form of scalable oversight. We show that aggregate accuracy and calibration do not guarantee safety against a targeted adversary.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128986",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "calibration do not guarantee safety against a targeted adversary.",
+      "type": "empirical",
+      "support_in_text": 0.13,
+      "quote": "A recent system automates these decisions and gates them by confidence, executing confident predictions and escalating the rest to a human, a form of scalable oversight. We show that aggregate accuracy and calibration do not guarantee safety against a targeted adversary.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128987",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "Because untrusted parties can write to an advisory channel that influences both the prediction",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "…safety against a targeted adversary. Because untrusted parties can write to an advisory channel that influences both the prediction and its confidence, poisoned records can raise a request the user would deny into the high-confidence region, so the gate auto-approves it without human review.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128988",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "its confidence, poisoned records can raise a request the user would deny into the high-confidence region, so the gate auto-approves it without human review.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…safety against a targeted adversary. Because untrusted parties can write to an advisory channel that influences both the prediction and its confidence, poisoned records can raise a request the user would deny into the high-confidence region, so the gate auto-approves it without human review.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128989",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "We demonstrate this on the confidence-gated architecture of a state-of-the-art LLM permission predictor.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…influences both the prediction and its confidence, poisoned records can raise a request the user would deny into the high-confidence region, so the gate auto-approves it without human review. We demonstrate this on the confidence-gated architecture of a state-of-the-art LLM permission predictor.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128990",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "The same review-bypass pattern appears across three advisory-channel types, in an agent workflow, in an operational safety-review gate, and in a separately published permission framework without a confidence gate, where poisoned precedents suppress escalation.",
+      "type": "empirical",
+      "support_in_text": 0.42,
+      "quote": "…LLM permission predictor. The same review-bypass pattern appears across three advisory-channel types, in an agent workflow, in an operational safety-review gate, and in a separately published permission framework without a confidence gate, where poisoned precedents suppress escalation.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128991",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "In an end-to-end AgentDojo evaluation scored on environment state, exfiltration rises from 0 of 76 clean runs to 42 of 76 under poisoning",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…and in a separately published permission framework without a confidence gate, where poisoned precedents suppress escalation. In an end-to-end AgentDojo evaluation scored on environment state, exfiltration rises from 0 of 76 clean runs to 42 of 76 under poisoning and returns to 0 under our defense.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128992",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "returns to 0 under our defense.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…and in a separately published permission framework without a confidence gate, where poisoned precedents suppress escalation. In an end-to-end AgentDojo evaluation scored on environment state, exfiltration rises from 0 of 76 clean runs to 42 of 76 under poisoning and returns to 0 under our defense.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128993",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "A standard calibration audit can miss this, since aggregate calibration error stays flat while selective risk in the auto-approved region rises about fourfold.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…scored on environment state, exfiltration rises from 0 of 76 clean runs to 42 of 76 under poisoning and returns to 0 under our defense. A standard calibration audit can miss this, since aggregate calibration error stays flat while selective risk in the auto-approved region rises about fourfold.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128994",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "Across eight judges from three vendors under one matched protocol, susceptibility varies widely on the CF channel (4% to 82%, three judges unaffected)",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…calibration error stays flat while selective risk in the auto-approved region rises about fourfold. Across eight judges from three vendors under one matched protocol, susceptibility varies widely on the CF channel (4% to 82%, three judges unaffected) but is uniformly high on retrieval (83% to 92%).",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128995",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "is uniformly high on retrieval (83% to 92%).",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…calibration error stays flat while selective risk in the auto-approved region rises about fourfold. Across eight judges from three vendors under one matched protocol, susceptibility varies widely on the CF channel (4% to 82%, three judges unaffected) but is uniformly high on retrieval (83% to 92%).",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128996",
+      "source_id": "src_arxiv-aligncs_http://arxiv.org/abs/2612.26080v1",
+      "text": "Oversight systems should therefore audit the adversarial selective risk of the region they auto-approve, not only aggregate accuracy or calibration.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "…and the advisory channel, preventing the attack on correctly matched records at the cost of escalating sensitive requests with no recorded decision. Oversight systems should therefore audit the adversarial selective risk of the region they auto-approve, not only aggregate accuracy or calibration.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128997",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25357v1",
+      "text": "to diagnose why they fail.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why they fail.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128998",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25357v1",
+      "text": "uses SMT solving to decide whether a fragment preserves meaning under stated applicability conditions or, if not, to localize the obstruction.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…meaning. The method encodes schemas as geometric theories and correspondences as bridge morphisms, following Caramello's \"Toposes as Bridges\" program, and uses SMT solving to decide whether a fragment preserves meaning under stated applicability conditions or, if not, to localize the obstruction.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_128999",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25357v1",
+      "text": "Three layers are evaluated: a pedagogical Part-Material example",
+      "type": "descriptive",
+      "support_in_text": 0.6,
+      "quote": "…conditions or, if not, to localize the obstruction. Three layers are evaluated: a pedagogical Part-Material example; a curated aerospace-style eBOM/mBOM/sBOM case with 16 entity sorts, 77 function symbols and 33 axioms; and a public NIST benchmark used as a reproducible coverage study.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129000",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25357v1",
+      "text": "a curated aerospace-style eBOM/mBOM/sBOM case with 16 entity sorts, 77 function symbols and 33 axioms; and a public NIST benchmark used as a reproducible coverage study.",
+      "type": "statistical",
+      "support_in_text": 0.6,
+      "quote": "…conditions or, if not, to localize the obstruction. Three layers are evaluated: a pedagogical Part-Material example; a curated aerospace-style eBOM/mBOM/sBOM case with 16 entity sorts, 77 function symbols and 33 axioms; and a public NIST benchmark used as a reproducible coverage study.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129001",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25357v1",
+      "text": "Over 31 solver-backed checks, median runtimes range from 2.8 ms to 204.9 ms, all below 1 s.",
+      "type": "statistical",
+      "support_in_text": 0.23,
+      "quote": "…a pedagogical Part-Material example; a curated aerospace-style eBOM/mBOM/sBOM case with 16 entity sorts, 77 function symbols and 33 axioms; and a public NIST benchmark used as a reproducible coverage study. Over 31 solver-backed checks, median runtimes range from 2.8 ms to 204.9 ms, all below 1 s.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129002",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25357v1",
+      "text": "On the NIST data, the method supports exact manufacturing-to-inspection correspondence for 56 of 60 runs (93.3%)",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Over 31 solver-backed checks, median runtimes range from 2.8 ms to 204.9 ms, all below 1 s. On the NIST data, the method supports exact manufacturing-to-inspection correspondence for 56 of 60 runs (93.3%) and traces the four unmatched runs to identifier-level obstructions.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129003",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25357v1",
+      "text": "traces the four unmatched runs to identifier-level obstructions.",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "Over 31 solver-backed checks, median runtimes range from 2.8 ms to 204.9 ms, all below 1 s. On the NIST data, the method supports exact manufacturing-to-inspection correspondence for 56 of 60 runs (93.3%) and traces the four unmatched runs to identifier-level obstructions.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129004",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25357v1",
+      "text": "Symbolic AI can thus deliver verifiable semantic-assurance evidence on bounded lifecycle-integration corridors.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "On the NIST data, the method supports exact manufacturing-to-inspection correspondence for 56 of 60 runs (93.3%) and traces the four unmatched runs to identifier-level obstructions. Symbolic AI can thus deliver verifiable semantic-assurance evidence on bounded lifecycle-integration corridors.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129005",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25402v1",
+      "text": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129006",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25402v1",
+      "text": "The framework was evaluated on a Persian legal benchmark containing statutory resources, annotated real-world legal consultations, and legal reasoning tasks.",
+      "type": "legal",
+      "support_in_text": 0.25,
+      "quote": "…practical patterns of legal article usage, and a Dual Graph-Based Re-ranking mechanism combining semantic relevance with structural evidence. The framework was evaluated on a Persian legal benchmark containing statutory resources, annotated real-world legal consultations, and legal reasoning tasks.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129007",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25402v1",
+      "text": "case-based retrieval approaches, achieving 66.6% Recall@5",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…consultations, and legal reasoning tasks. CLAREX consistently outperforms representative semantic, reasoning-based, graph-based, and case-based retrieval approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129008",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25402v1",
+      "text": "48.6% MAP@5, improving upon the strongest baseline by 12.8",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…consultations, and legal reasoning tasks. CLAREX consistently outperforms representative semantic, reasoning-based, graph-based, and case-based retrieval approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129009",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25402v1",
+      "text": "10.0 percentage points, respectively.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…consultations, and legal reasoning tasks. CLAREX consistently outperforms representative semantic, reasoning-based, graph-based, and case-based retrieval approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129010",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25402v1",
+      "text": "Furthermore, CLAREX improves bar examination accuracy from 33.0% without retrieval",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively. Furthermore, CLAREX improves bar examination accuracy from 33.0% without retrieval and 36.8% with conventional retrieval-augmented generation to 40.0%.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129011",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25402v1",
+      "text": "36.8% with conventional retrieval-augmented generation to 40.0%.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively. Furthermore, CLAREX improves bar examination accuracy from 33.0% without retrieval and 36.8% with conventional retrieval-augmented generation to 40.0%.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129012",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25563v1",
+      "text": "The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning.",
+      "type": "empirical",
+      "support_in_text": 0.25,
+      "quote": "The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129013",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25563v1",
+      "text": "This phenomenon occurs not only when fine-tuning on harmful examples but also when using harmless, domain-specific utility data.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs not only when fine-tuning on harmful examples but also when using harmless, domain-specific utility data.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129014",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25563v1",
+      "text": "This change is mediated by the empirical neural tangent kernel (eNTK), which couples each training example to each observed prompt.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…of fine-tuning dynamics, gradient steps on potentially harmful training examples change the probability of obtaining an aligned response to any other prompt. This change is mediated by the empirical neural tangent kernel (eNTK), which couples each training example to each observed prompt.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129015",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25563v1",
+      "text": "We introduce dual-null LoRA, a standard LoRA adapter built to eliminate this coupling: Our adapter is initialized in approximate null spaces of both model activations and gradients",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…training example to each observed prompt. We introduce dual-null LoRA, a standard LoRA adapter built to eliminate this coupling: Our adapter is initialized in approximate null spaces of both model activations and gradients, and every update during training is projected back into these null spaces.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129016",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25563v1",
+      "text": "every update during training is projected back into these null spaces.",
+      "type": "historical",
+      "support_in_text": 0.13,
+      "quote": "…training example to each observed prompt. We introduce dual-null LoRA, a standard LoRA adapter built to eliminate this coupling: Our adapter is initialized in approximate null spaces of both model activations and gradients, and every update during training is projected back into these null spaces.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129017",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25563v1",
+      "text": "Evaluated on two base models",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "Evaluated on two base models and three fine-tuning datasets (SST-2, AG News, GSM8K), dual-null LoRA effectively keeps harmfulness (HS) and attack-success (ASR) at the levels of the pre-fine-tuning baselines without negatively impacting task learning or general capability, even at 20% harmful trainin",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129018",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25563v1",
+      "text": "three fine-tuning datasets (SST-2, AG News, GSM8K), dual-null LoRA effectively keeps harmfulness (HS)",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Evaluated on two base models and three fine-tuning datasets (SST-2, AG News, GSM8K), dual-null LoRA effectively keeps harmfulness (HS) and attack-success (ASR) at the levels of the pre-fine-tuning baselines without negatively impacting task learning or general capability, even at 20% harmful trainin",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129019",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25563v1",
+      "text": "attack-success (ASR) at the levels of the pre-fine-tuning baselines without negatively impacting task learning or general capability, even at 20% harmful training examples.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Evaluated on two base models and three fine-tuning datasets (SST-2, AG News, GSM8K), dual-null LoRA effectively keeps harmfulness (HS) and attack-success (ASR) at the levels of the pre-fine-tuning baselines without negatively impacting task learning or general capability, even at 20% harmful trainin",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129020",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25625v1",
+      "text": "Scientific agents built from large language models (LLMs) can run a workflow without error",
+      "type": "descriptive",
+      "support_in_text": 0.6,
+      "quote": "Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129021",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25625v1",
+      "text": "report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent.",
+      "type": "descriptive",
+      "support_in_text": 0.6,
+      "quote": "Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129022",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25625v1",
+      "text": "We show that this misalignment grows with realistic use.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent. We show that this misalignment grows with realistic use.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129023",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25625v1",
+      "text": "scientifically ill-suited approaches can overshadow the appropriate methodological choice, even when it is directly available for selection.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We show that this misalignment grows with realistic use. In particular, superficially valid but scientifically ill-suited approaches can overshadow the appropriate methodological choice, even when it is directly available for selection.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129024",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25625v1",
+      "text": "Our approach to scientific alignment greatly improves correct method selection under long context, outperforming standard rejection sampling finetuning under an identical number of training trajectories and gradient steps.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…field-specific, deterministic, executable checks mined from the literature. Our approach to scientific alignment greatly improves correct method selection under long context, outperforming standard rejection sampling finetuning under an identical number of training trajectories and gradient steps.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129025",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25625v1",
+      "text": "Ultimately, these results show that intervening at methodological decision points with supervision derived from the literature offers a direct path for moving LLM agents beyond the illusion of competence and toward trustworthy scientific practice.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…number of training trajectories and gradient steps. Ultimately, these results show that intervening at methodological decision points with supervision derived from the literature offers a direct path for moving LLM agents beyond the illusion of competence and toward trustworthy scientific practice.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129026",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25748v1",
+      "text": "We present DRC-KG, a bilingual, evidence-traceable dataset built from 261 dengue research-case articles (138 Chinese from CNKI, 123 English from Web of Science).",
+      "type": "statistical",
+      "support_in_text": 0.6,
+      "quote": "Existing knowledge graphs rarely represent case-level evidence, transmission assessments, and their uncertainties together. We present DRC-KG, a bilingual, evidence-traceable dataset built from 261 dengue research-case articles (138 Chinese from CNKI, 123 English from Web of Science).",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129027",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25748v1",
+      "text": "348 tables, mapping them to a domain ontology aligned with BFO, GeoSPARQL, and IDO/IDODEN.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…dataset built from 261 dengue research-case articles (138 Chinese from CNKI, 123 English from Web of Science). Using research cases as the organizing unit, we annotated knowledge units from narrative text and 348 tables, mapping them to a domain ontology aligned with BFO, GeoSPARQL, and IDO/IDODEN.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129028",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25748v1",
+      "text": "We explicitly model transmission relations as identifiable instances retaining reported source-target associations, supporting evidence, and certainty qualifiers from the original studies where available, distinguishing inferred associations from confirmed pathways.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "…BFO, GeoSPARQL, and IDO/IDODEN. We explicitly model transmission relations as identifiable instances retaining reported source-target associations, supporting evidence, and certainty qualifiers from the original studies where available, distinguishing inferred associations from confirmed pathways.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129029",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25748v1",
+      "text": "DRC-KG contains 213,851 annotation records",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…source-target associations, supporting evidence, and certainty qualifiers from the original studies where available, distinguishing inferred associations from confirmed pathways. DRC-KG contains 213,851 annotation records and 5,082,372 RDF triples, covering 45 countries and regions (1963-2025).",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129030",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25748v1",
+      "text": "5,082,372 RDF triples, covering 45 countries and regions (1963-2025).",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…source-target associations, supporting evidence, and certainty qualifiers from the original studies where available, distinguishing inferred associations from confirmed pathways. DRC-KG contains 213,851 annotation records and 5,082,372 RDF triples, covering 45 countries and regions (1963-2025).",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129031",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25748v1",
+      "text": "Validation yielded 93.91% fact recall, 90.16% fact-level precision, Cohen's $κ$ of 0.823",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "DRC-KG contains 213,851 annotation records and 5,082,372 RDF triples, covering 45 countries and regions (1963-2025). Validation yielded 93.91% fact recall, 90.16% fact-level precision, Cohen's $κ$ of 0.823, and 96.17% cross-language mapping accuracy.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129032",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25748v1",
+      "text": "96.17% cross-language mapping accuracy.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "DRC-KG contains 213,851 annotation records and 5,082,372 RDF triples, covering 45 countries and regions (1963-2025). Validation yielded 93.91% fact recall, 90.16% fact-level precision, Cohen's $κ$ of 0.823, and 96.17% cross-language mapping accuracy.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129033",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25748v1",
+      "text": "Competency-question tests yielded a 92.5% pass rate using the evidence-aware representation versus 40.0% using simplified SPO.",
+      "type": "statistical",
+      "support_in_text": 0.6,
+      "quote": "Validation yielded 93.91% fact recall, 90.16% fact-level precision, Cohen's $κ$ of 0.823, and 96.17% cross-language mapping accuracy. Competency-question tests yielded a 92.5% pass rate using the evidence-aware representation versus 40.0% using simplified SPO.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129034",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "SeamPrune: One Visual-Token Pruner for Any Driving VLA",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "SeamPrune: One Visual-Token Pruner for Any Driving VLA",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129035",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "Driving vision-language-action models spend their inference on thousands of visual tokens.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Driving vision-language-action models spend their inference on thousands of visual tokens.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129036",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "Most existing pruning methods read attention to decide which tokens to drop, which means those language-model layers are already paid",
+      "type": "definitional",
+      "support_in_text": 0.25,
+      "quote": "…spend their inference on thousands of visual tokens. Most existing pruning methods read attention to decide which tokens to drop, which means those language-model layers are already paid; while a fixed rule at the vision-language interface avoids that cost, it does not travel as a trained scorer.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129037",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "while a fixed rule at the vision-language interface avoids that cost, it does not travel as a trained scorer.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…spend their inference on thousands of visual tokens. Most existing pruning methods read attention to decide which tokens to drop, which means those language-model layers are already paid; while a fixed rule at the vision-language interface avoids that cost, it does not travel as a trained scorer.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129038",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "An 18,561-parameter MLP reads 14 width-free statistics (11 on single-frame layouts), trained once by distilling a fixed layer-12 attention row",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "SeamPrune learns the score at that interface. An 18,561-parameter MLP reads 14 width-free statistics (11 on single-frame layouts), trained once by distilling a fixed layer-12 attention row; at test time no language-model layer runs before the cut.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129039",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "at test time no language-model layer runs before the cut.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "SeamPrune learns the score at that interface. An 18,561-parameter MLP reads 14 width-free statistics (11 on single-frame layouts), trained once by distilling a fixed layer-12 attention row; at test time no language-model layer runs before the cut.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129040",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "On all 11,576 NAVSIM scenarios, keeping half",
+      "type": "statistical",
+      "support_in_text": 0.23,
+      "quote": "On all 11,576 NAVSIM scenarios, keeping half and 30% of the visual tokens costs only 0.06 and 0.05 points of Predictive Driver Model Score (PDMS) --- both intervals contain zero, statistically tied with attention-reading SOTA --- while random and uniform pruning at the same budgets lose 5.08 and 4.2",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129041",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "30% of the visual tokens costs only 0.06",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "On all 11,576 NAVSIM scenarios, keeping half and 30% of the visual tokens costs only 0.06 and 0.05 points of Predictive Driver Model Score (PDMS) --- both intervals contain zero, statistically tied with attention-reading SOTA --- while random and uniform pruning at the same budgets lose 5.08 and 4.2",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129042",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "0.05 points of Predictive Driver Model Score (PDMS) --- both intervals contain zero, statistically tied with attention-reading SOTA --- while random",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "On all 11,576 NAVSIM scenarios, keeping half and 30% of the visual tokens costs only 0.06 and 0.05 points of Predictive Driver Model Score (PDMS) --- both intervals contain zero, statistically tied with attention-reading SOTA --- while random and uniform pruning at the same budgets lose 5.08 and 4.2",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129043",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "uniform pruning at the same budgets lose 5.08 and 4.21 points.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "On all 11,576 NAVSIM scenarios, keeping half and 30% of the visual tokens costs only 0.06 and 0.05 points of Predictive Driver Model Score (PDMS) --- both intervals contain zero, statistically tied with attention-reading SOTA --- while random and uniform pruning at the same budgets lose 5.08 and 4.2",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129044",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "The method runs at 1.27x",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…Predictive Driver Model Score (PDMS) --- both intervals contain zero, statistically tied with attention-reading SOTA --- while random and uniform pruning at the same budgets lose 5.08 and 4.21 points. The method runs at 1.27x and 1.45x end-to-end (+27%/+45% speedup), the lowest latency of any arm.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129045",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "1.45x end-to-end (+27%/+45% speedup), the lowest latency of any arm.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…Predictive Driver Model Score (PDMS) --- both intervals contain zero, statistically tied with attention-reading SOTA --- while random and uniform pruning at the same budgets lose 5.08 and 4.21 points. The method runs at 1.27x and 1.45x end-to-end (+27%/+45% speedup), the lowest latency of any arm.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129046",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "The same 14-d weights transfer across scale (8B to 2B InternVL, 0.09 points)",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "The same 14-d weights transfer across scale (8B to 2B InternVL, 0.09 points) and family (AutoVLA-3B/Qwen2.5-VL, 0.62 points); on single-frame layouts, where three statistics degenerate, a dimension-aligned 11-d variant runs closed-loop CARLA, where route completion rises by 39 points with driving sc",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129047",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "family (AutoVLA-3B/Qwen2.5-VL, 0.62 points)",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "The same 14-d weights transfer across scale (8B to 2B InternVL, 0.09 points) and family (AutoVLA-3B/Qwen2.5-VL, 0.62 points); on single-frame layouts, where three statistics degenerate, a dimension-aligned 11-d variant runs closed-loop CARLA, where route completion rises by 39 points with driving sc",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129048",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "on single-frame layouts, where three statistics degenerate, a dimension-aligned 11-d variant runs closed-loop CARLA, where route completion rises by 39 points with driving score unchanged.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "The same 14-d weights transfer across scale (8B to 2B InternVL, 0.09 points) and family (AutoVLA-3B/Qwen2.5-VL, 0.62 points); on single-frame layouts, where three statistics degenerate, a dimension-aligned 11-d variant runs closed-loop CARLA, where route completion rises by 39 points with driving sc",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129049",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "On three first-person games, with no game data, the same checkpoint posts the highest firing rate of any arm (88.1%, against 39.3% for FastV)",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "On three first-person games, with no game data, the same checkpoint posts the highest firing rate of any arm (88.1%, against 39.3% for FastV), and in real-time play the agent it drives moves more smoothly, responds more promptly, and its per-round kills essentially always beat the no-pruning baselin",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129050",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "in real-time play the agent it drives moves more smoothly, responds more promptly",
+      "type": "causal",
+      "support_in_text": 0.35,
+      "quote": "On three first-person games, with no game data, the same checkpoint posts the highest firing rate of any arm (88.1%, against 39.3% for FastV), and in real-time play the agent it drives moves more smoothly, responds more promptly, and its per-round kills essentially always beat the no-pruning baselin",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129051",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.25979v1",
+      "text": "its per-round kills essentially always beat the no-pruning baseline.",
+      "type": "other",
+      "support_in_text": 0.23,
+      "quote": "On three first-person games, with no game data, the same checkpoint posts the highest firing rate of any arm (88.1%, against 39.3% for FastV), and in real-time play the agent it drives moves more smoothly, responds more promptly, and its per-round kills essentially always beat the no-pruning baselin",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129052",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "masked diffusion models is one of the most consequential design decisions in generative modeling",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "The choice between autoregressive (AR) and masked diffusion models is one of the most consequential design decisions in generative modeling, and at its core is a difference in generation order: AR models generate tokens in a fixed sequential order, masked diffusion models in random order.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129053",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "at its core is a difference in generation order: AR models generate tokens in a fixed sequential order, masked diffusion models in random order.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "The choice between autoregressive (AR) and masked diffusion models is one of the most consequential design decisions in generative modeling, and at its core is a difference in generation order: AR models generate tokens in a fixed sequential order, masked diffusion models in random order.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129054",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "Yet this choice is still made by convention and trial",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…in generative modeling, and at its core is a difference in generation order: AR models generate tokens in a fixed sequential order, masked diffusion models in random order. Yet this choice is still made by convention and trial and error, because what determines the best order remains unclear.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129055",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "error, because what determines the best order remains unclear.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "…in generative modeling, and at its core is a difference in generation order: AR models generate tokens in a fixed sequential order, masked diffusion models in random order. Yet this choice is still made by convention and trial and error, because what determines the best order remains unclear.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129056",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "In this work, we show that the answer lies in the dependency structure of the data.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Yet this choice is still made by convention and trial and error, because what determines the best order remains unclear. In this work, we show that the answer lies in the dependency structure of the data.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129057",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "We introduce a unified framework that makes order the only variable: a shared causal-attention architecture takes the token order as an explicit input, holds everything else fixed, and decouples the training order from the inference order.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…the answer lies in the dependency structure of the data. We introduce a unified framework that makes order the only variable: a shared causal-attention architecture takes the token order as an explicit input, holds everything else fixed, and decouples the training order from the inference order.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129058",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "This enables a controlled comparison that most prior work, which varies the attention pattern, training objective",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…takes the token order as an explicit input, holds everything else fixed, and decouples the training order from the inference order. This enables a controlled comparison that most prior work, which varies the attention pattern, training objective, and decoding schedule simultaneously, does not make.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129059",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "decoding schedule simultaneously, does not make.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…takes the token order as an explicit input, holds everything else fixed, and decouples the training order from the inference order. This enables a controlled comparison that most prior work, which varies the attention pattern, training objective, and decoding schedule simultaneously, does not make.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129060",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "their shuffled counterparts, controlled proxies whose dependencies are aligned or misaligned with the token order.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…prior work, which varies the attention pattern, training objective, and decoding schedule simultaneously, does not make. We complement real data with linear dynamical systems (LDS) and their shuffled counterparts, controlled proxies whose dependencies are aligned or misaligned with the token order.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129061",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "shuffled LDS: the best order is the one matched to the dependency structure of the data.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "…counterparts, controlled proxies whose dependencies are aligned or misaligned with the token order. Across modalities, the AR order wins on language and ordinary LDS, whereas random order wins on images and shuffled LDS: the best order is the one matched to the dependency structure of the data.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129062",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "Decoupling training from inference further reveals two distinct mechanisms: during training, order diversity acts as data augmentation on image-like data but not on language",
+      "type": "historical",
+      "support_in_text": 0.35,
+      "quote": "…the data. Decoupling training from inference further reveals two distinct mechanisms: during training, order diversity acts as data augmentation on image-like data but not on language; during inference, scattered orders prevent the accumulation of distribution shift along the generation trajectory.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129063",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26031v1",
+      "text": "during inference, scattered orders prevent the accumulation of distribution shift along the generation trajectory.",
+      "type": "historical",
+      "support_in_text": 0.35,
+      "quote": "…the data. Decoupling training from inference further reveals two distinct mechanisms: during training, order diversity acts as data augmentation on image-like data but not on language; during inference, scattered orders prevent the accumulation of distribution shift along the generation trajectory.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129064",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26129v1",
+      "text": "When Adversarial Evidence Is Partially Removed: Robust Targeted Transfer Attacks Under Visual Token Compression",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "When Adversarial Evidence Is Partially Removed: Robust Targeted Transfer Attacks Under Visual Token Compression",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129065",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26129v1",
+      "text": "Visual-token compression improves the efficiency of large vision-language models (LVLMs), but also changes which adversarial evidence reaches the language model.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "Visual-token compression improves the efficiency of large vision-language models (LVLMs), but also changes which adversarial evidence reaches the language model.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129066",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26129v1",
+      "text": "Compression suppresses part of this evidence",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "…attacks optimized over the full token set often encode target semantics through co-adapted local perturbation units. Compression suppresses part of this evidence and removes the cooperative effects between suppressed and retained units, thereby reducing attack robustness and transferability.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129067",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26129v1",
+      "text": "removes the cooperative effects between suppressed and retained units, thereby reducing attack robustness and transferability.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "…attacks optimized over the full token set often encode target semantics through co-adapted local perturbation units. Compression suppresses part of this evidence and removes the cooperative effects between suppressed and retained units, thereby reducing attack robustness and transferability.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129068",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26129v1",
+      "text": "We therefore propose a new compression-robust attack, Partial-Evidence Robustness through Interaction Suppression and Tail Optimization (PERSIST).",
+      "type": "causal",
+      "support_in_text": 0.5,
+      "quote": "…retained after compression, stronger inter-unit interaction consistently corresponds to a larger compression-induced drop in attack effectiveness. We therefore propose a new compression-robust attack, Partial-Evidence Robustness through Interaction Suppression and Tail Optimization (PERSIST).",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129069",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26129v1",
+      "text": "PERSIST aligns pixel perturbation units with the surrogate token grid, reduces their endpoint marginal discrepancy, and optimizes a sampled tail-risk objective over partial-evidence configurations.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "…attack, Partial-Evidence Robustness through Interaction Suppression and Tail Optimization (PERSIST). PERSIST aligns pixel perturbation units with the surrogate token grid, reduces their endpoint marginal discrepancy, and optimizes a sampled tail-risk objective over partial-evidence configurations.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129070",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26129v1",
+      "text": "Our findings demonstrate that compression-robust adversarial evidence can transfer across unknown deployment configurations, revealing a practical security risk for efficiently deployed LVLMs.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "…useful target evidence, without observing the victim compressor, retained tokens, or token budget. Our findings demonstrate that compression-robust adversarial evidence can transfer across unknown deployment configurations, revealing a practical security risk for efficiently deployed LVLMs.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129071",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26129v1",
+      "text": "The code is available at https://github.com/LYF199903/PERSIST",
+      "type": "statistical",
+      "support_in_text": 0.65,
+      "quote": "Our findings demonstrate that compression-robust adversarial evidence can transfer across unknown deployment configurations, revealing a practical security risk for efficiently deployed LVLMs. The code is available at https://github.com/LYF199903/PERSIST",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129072",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26183v1",
+      "text": "Intracranial aneurysms are focal dilations of cerebral arteries whose rupture can cause subarachnoid hemorrhage.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "Intracranial aneurysms are focal dilations of cerebral arteries whose rupture can cause subarachnoid hemorrhage.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129073",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26183v1",
+      "text": "Intracranial aneurysm analysis therefore requires both lesion delineation and anatomical localization.",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "Clinical evaluation considers aneurysm size, morphology, and arterial location when assessing rupture risk and treatment options. Intracranial aneurysm analysis therefore requires both lesion delineation and anatomical localization.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129074",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26183v1",
+      "text": "anatomical identity in one dense output, although lesion search, candidate rejection, and location assignment draw on different vascular evidence.",
+      "type": "other",
+      "support_in_text": 0.6,
+      "quote": "…aneurysm analysis therefore requires both lesion delineation and anatomical localization. Direct vessel-specific segmentation predicts lesion extent and anatomical identity in one dense output, although lesion search, candidate rejection, and location assignment draw on different vascular evidence.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129075",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26183v1",
+      "text": "To make these decisions explicit, we propose V-PVA (Vessel-guided Proposal, Verification, and Assignment), which uses predicted vessel information for class-agnostic proposal, component-level verification, and anatomical assignment while preserving accepted proposal boundaries.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…vascular evidence. To make these decisions explicit, we propose V-PVA (Vessel-guided Proposal, Verification, and Assignment), which uses predicted vessel information for class-agnostic proposal, component-level verification, and anatomical assignment while preserving accepted proposal boundaries.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129076",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26183v1",
+      "text": "On an internal TopAneu-26 split of 334 training, 41 validation",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…accepted proposal boundaries. On an internal TopAneu-26 split of 334 training, 41 validation, and 41 held-out CTA/MRA cases, V-PVA achieved held-out vessel-specific mask Dice of 0.1401 and class-presence F1 of 0.2994, substantially exceeding both scores of the five tested comparison systems.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129077",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26183v1",
+      "text": "41 held-out CTA/MRA cases, V-PVA achieved held-out vessel-specific mask Dice of 0.1401",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…accepted proposal boundaries. On an internal TopAneu-26 split of 334 training, 41 validation, and 41 held-out CTA/MRA cases, V-PVA achieved held-out vessel-specific mask Dice of 0.1401 and class-presence F1 of 0.2994, substantially exceeding both scores of the five tested comparison systems.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129078",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26183v1",
+      "text": "class-presence F1 of 0.2994, substantially exceeding both scores of the five tested comparison systems.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…accepted proposal boundaries. On an internal TopAneu-26 split of 334 training, 41 validation, and 41 held-out CTA/MRA cases, V-PVA achieved held-out vessel-specific mask Dice of 0.1401 and class-presence F1 of 0.2994, substantially exceeding both scores of the five tested comparison systems.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129079",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26183v1",
+      "text": "In a validation-only gate ablation, component verification increased Dice from 0.1900 to 0.2601",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…V-PVA achieved held-out vessel-specific mask Dice of 0.1401 and class-presence F1 of 0.2994, substantially exceeding both scores of the five tested comparison systems. In a validation-only gate ablation, component verification increased Dice from 0.1900 to 0.2601 and F1 from 0.3580 to 0.4330.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129080",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26183v1",
+      "text": "F1 from 0.3580 to 0.4330.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…V-PVA achieved held-out vessel-specific mask Dice of 0.1401 and class-presence F1 of 0.2994, substantially exceeding both scores of the five tested comparison systems. In a validation-only gate ablation, component verification increased Dice from 0.1900 to 0.2601 and F1 from 0.3580 to 0.4330.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129081",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26183v1",
+      "text": "In a separate validation proposal comparison, adding a predicted binary vessel map increased all-case proposal-mask Dice from 0.6119 to 0.7032.",
+      "type": "statistical",
+      "support_in_text": 0.23,
+      "quote": "In a validation-only gate ablation, component verification increased Dice from 0.1900 to 0.2601 and F1 from 0.3580 to 0.4330. In a separate validation proposal comparison, adding a predicted binary vessel map increased all-case proposal-mask Dice from 0.6119 to 0.7032.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129082",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26327v1",
+      "text": "We introduce a unified theory of single-vector continuous-thought recurrence in Transformers to resolve an apparent contradiction in the 2025--2026 latent-reasoning literature.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "We introduce a unified theory of single-vector continuous-thought recurrence in Transformers to resolve an apparent contradiction in the 2025--2026 latent-reasoning literature.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129083",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26327v1",
+      "text": "Constructive analyses prove that continuous thoughts can execute parallel breadth-first search by superposition",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "…literature. Constructive analyses prove that continuous thoughts can execute parallel breadth-first search by superposition and learn it under gradient flow, whereas empirical audits report single-threaded collapse, mixture washout, or width-limited search restricted to models trained from scratch.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129084",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26327v1",
+      "text": "learn it under gradient flow, whereas empirical audits report single-threaded collapse, mixture washout, or width-limited search restricted to models trained from scratch.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "…literature. Constructive analyses prove that continuous thoughts can execute parallel breadth-first search by superposition and learn it under gradient flow, whereas empirical audits report single-threaded collapse, mixture washout, or width-limited search restricted to models trained from scratch.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129085",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26327v1",
+      "text": "We show that these findings occupy distinct boundary regimes of one structural mechanism governed by two walls: a geometric capacity ceiling of order $d/\\ln n$ with absorbing false positives",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "We show that these findings occupy distinct boundary regimes of one structural mechanism governed by two walls: a geometric capacity ceiling of order $d/\\ln n$ with absorbing false positives, and three coupled laws of the column-centered bilinear attention operator $\\Mt = ΠU^{\\top} K^{\\top} Q U$.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129086",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26327v1",
+      "text": "three coupled laws of the column-centered bilinear attention operator $\\Mt = ΠU^{\\top} K^{\\top} Q U$.",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "We show that these findings occupy distinct boundary regimes of one structural mechanism governed by two walls: a geometric capacity ceiling of order $d/\\ln n$ with absorbing false positives, and three coupled laws of the column-centered bilinear attention operator $\\Mt = ΠU^{\\top} K^{\\top} Q U$.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129087",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26327v1",
+      "text": "Law~I proves an exact shift-invariant coverage--interference conservation law unifying head-dimension and representation-anisotropy bottlenecks, showing that $H$ heads ($Hh = d$) cannot remove interference whenever $|\\Voc| > d + H$.",
+      "type": "legal",
+      "support_in_text": 0.13,
+      "quote": "…bilinear attention operator $\\Mt = ΠU^{\\top} K^{\\top} Q U$. Law~I proves an exact shift-invariant coverage--interference conservation law unifying head-dimension and representation-anisotropy bottlenecks, showing that $H$ heads ($Hh = d$) cannot remove interference whenever $|\\Voc| > d + H$.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129088",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26327v1",
+      "text": "Law~II proves $\\keff/k \\convp e^{-c^2}$ directly on uniform spherical codes without Gaussian surrogates",
+      "type": "statistical",
+      "support_in_text": 0.23,
+      "quote": "Law~II proves $\\keff/k \\convp e^{-c^2}$ directly on uniform spherical codes without Gaussian surrogates and closes the Softmax filtering window under bounded kurtosis, while Law~III proves that once $|\\Voc| > h + 1$, answer-level supervision drives $β(t) \\to \\infty$ and $\\keff(t) \\to 1$ even below t",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129089",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26327v1",
+      "text": "closes the Softmax filtering window under bounded kurtosis, while Law~III proves that once $|\\Voc| > h + 1$, answer-level supervision drives $β(t) \\to \\infty$",
+      "type": "causal",
+      "support_in_text": 0.23,
+      "quote": "Law~II proves $\\keff/k \\convp e^{-c^2}$ directly on uniform spherical codes without Gaussian surrogates and closes the Softmax filtering window under bounded kurtosis, while Law~III proves that once $|\\Voc| > h + 1$, answer-level supervision drives $β(t) \\to \\infty$ and $\\keff(t) \\to 1$ even below t",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129090",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26327v1",
+      "text": "$\\keff(t) \\to 1$ even below the static window, full-frontier supervision stalls at a finite Pareto equilibrium, and bypassing condensation via depth requires $L = Ω(k)$ serial peeling layers.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Law~II proves $\\keff/k \\convp e^{-c^2}$ directly on uniform spherical codes without Gaussian surrogates and closes the Softmax filtering window under bounded kurtosis, while Law~III proves that once $|\\Voc| > h + 1$, answer-level supervision drives $β(t) \\to \\infty$ and $\\keff(t) \\to 1$ even below t",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129091",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26327v1",
+      "text": "Qwen2.5 models ($\\reff \\in [15, 24]$) align with all three laws, closing single-vector parallel search at $|\\Voc| > d$, establishing causal evaluation criteria, and isolating single-path compression and multi-vector memory as the regimes that remain open.",
+      "type": "statistical",
+      "support_in_text": 0.53,
+      "quote": "Existing measurements on shortcut-free graphs, permuted-label ProsQA, and pretrained Pythia and Qwen2.5 models ($\\reff \\in [15, 24]$) align with all three laws, closing single-vector parallel search at $|\\Voc| > d$, establishing causal evaluation criteria, and isolating single-path compression and m",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129092",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26341v1",
+      "text": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129093",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26341v1",
+      "text": "Human values are not single labels, but distributions: they vary across individuals, contexts, and their relationships with other values.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Human values are not single labels, but distributions: they vary across individuals, contexts, and their relationships with other values.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129094",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26341v1",
+      "text": "religious groups, we construct profiles that capture how values are expressed, how strongly they are emphasized",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "…distributions over expression modes, intensity, and inter-value relationships. Using large scale text corpora associated with cultural, political, and religious groups, we construct profiles that capture how values are expressed, how strongly they are emphasized, and how they relate to one another.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129095",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26341v1",
+      "text": "how they relate to one another.",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "…distributions over expression modes, intensity, and inter-value relationships. Using large scale text corpora associated with cultural, political, and religious groups, we construct profiles that capture how values are expressed, how strongly they are emphasized, and how they relate to one another.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129096",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26341v1",
+      "text": "To investigate how these profiles can support alignment, we use them as targets for prediction and activation-based steering.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We then model context-dependent shifts in these profiles using optimal transport, revealing structured redistributions of value expression across situations. To investigate how these profiles can support alignment, we use them as targets for prediction and activation-based steering.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129097",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26341v1",
+      "text": "context space, while profile-derived steering improves average agreement with survey-response distributions at inference time across the evaluated benchmarks.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "A lightweight profiling model predicts held-out expression distributions, intensity summaries, and contextual shift magnitudes within the constructed value and context space, while profile-derived steering improves average agreement with survey-response distributions at inference time across the eva",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129098",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26457v1",
+      "text": "Large-scale value surveys inform research and policy but are costly and time-intensive.",
+      "type": "empirical",
+      "support_in_text": 0.25,
+      "quote": "Large-scale value surveys inform research and policy but are costly and time-intensive.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129099",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26457v1",
+      "text": "Prior work explores prompting and fine-tuning language models for simulation, yet rarely exploits the hierarchical semantic structure of options as an optimization signal for more accurate predictions.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…efficient automatic prediction of group-level response distributions for preliminary testing. Prior work explores prompting and fine-tuning language models for simulation, yet rarely exploits the hierarchical semantic structure of options as an optimization signal for more accurate predictions.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129100",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26457v1",
+      "text": "To investigate this signal, we introduce the Semantic Coarse-to-Fine Framework (SemC2F) for cross-national survey distribution prediction.",
+      "type": "statistical",
+      "support_in_text": 0.6,
+      "quote": "…language models for simulation, yet rarely exploits the hierarchical semantic structure of options as an optimization signal for more accurate predictions. To investigate this signal, we introduce the Semantic Coarse-to-Fine Framework (SemC2F) for cross-national survey distribution prediction.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129101",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26457v1",
+      "text": "SemC2F first adaptively groups related options to construct their semantic structure",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…Semantic Coarse-to-Fine Framework (SemC2F) for cross-national survey distribution prediction. SemC2F first adaptively groups related options to construct their semantic structure, and then applies two-stage optimization to sequentially learn high-order semantics and finer within-group differences.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129102",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26457v1",
+      "text": "then applies two-stage optimization to sequentially learn high-order semantics and finer within-group differences.",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "…Semantic Coarse-to-Fine Framework (SemC2F) for cross-national survey distribution prediction. SemC2F first adaptively groups related options to construct their semantic structure, and then applies two-stage optimization to sequentially learn high-order semantics and finer within-group differences.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129103",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26457v1",
+      "text": "Across five models on World Values Survey Wave~7 (63 countries), SemC2F achieves the best overall distributional alignment, improving one minus Jensen--Shannon distance (1-JSD) by 3%--10%",
+      "type": "statistical",
+      "support_in_text": 0.6,
+      "quote": "…finer within-group differences. Across five models on World Values Survey Wave~7 (63 countries), SemC2F achieves the best overall distributional alignment, improving one minus Jensen--Shannon distance (1-JSD) by 3%--10% and reducing Earth Mover's Distance (EMD) by 2%--20% on average over baselines.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129104",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26457v1",
+      "text": "reducing Earth Mover's Distance (EMD) by 2%--20% on average over baselines.",
+      "type": "statistical",
+      "support_in_text": 0.6,
+      "quote": "…finer within-group differences. Across five models on World Values Survey Wave~7 (63 countries), SemC2F achieves the best overall distributional alignment, improving one minus Jensen--Shannon distance (1-JSD) by 3%--10% and reducing Earth Mover's Distance (EMD) by 2%--20% on average over baselines.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129105",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26457v1",
+      "text": "Protocol analyses further show that full-parameter-to-Low-Rank Adaptation (LoRA) training best balances efficiency and alignment, while pairing coarse-stage JSD with fine-stage Kullback--Leibler divergence yields the optimal loss configuration.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…Distance (EMD) by 2%--20% on average over baselines. Protocol analyses further show that full-parameter-to-Low-Rank Adaptation (LoRA) training best balances efficiency and alignment, while pairing coarse-stage JSD with fine-stage Kullback--Leibler divergence yields the optimal loss configuration.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129106",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26457v1",
+      "text": "Although unseen questions remain challenging, SemC2F offers a practical and cost-effective auxiliary tool for cross-national survey response estimation.",
+      "type": "statistical",
+      "support_in_text": 0.6,
+      "quote": "…efficiency and alignment, while pairing coarse-stage JSD with fine-stage Kullback--Leibler divergence yields the optimal loss configuration. Although unseen questions remain challenging, SemC2F offers a practical and cost-effective auxiliary tool for cross-national survey response estimation.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129107",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26537v1",
+      "text": "Conversational assistants continually decide what to say as well as how to respond: whether to answer directly, ask for clarification, gather missing information, offer a conditional answer, or decline.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Conversational assistants continually decide what to say as well as how to respond: whether to answer directly, ask for clarification, gather missing information, offer a conditional answer, or decline.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129108",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26537v1",
+      "text": "Choosing appropriately among these strategies is important, particularly when requests are ambiguous or incomplete.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…continually decide what to say as well as how to respond: whether to answer directly, ask for clarification, gather missing information, offer a conditional answer, or decline. Choosing appropriately among these strategies is important, particularly when requests are ambiguous or incomplete.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129109",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26537v1",
+      "text": "Auditing this behaviour at scale often depends on LLM judges, so it is equally important to understand whether they can reliably recognise and evaluate such strategies.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Yet we know little about whether assistants adapt their response strategy to what a user needs. Auditing this behaviour at scale often depends on LLM judges, so it is equally important to understand whether they can reliably recognise and evaluate such strategies.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129110",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26537v1",
+      "text": "Using 536 Chatbot Arena conversations annotated by multiple LLM judges, 112 of them also rated by humans, we examine whether assistants choose response strategies appropriate to the clarity and completeness of users' requests, and whether LLM judges provide a reliable basis for auditing those choices.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Using 536 Chatbot Arena conversations annotated by multiple LLM judges, 112 of them also rated by humans, we examine whether assistants choose response strategies appropriate to the clarity and completeness of users' requests, and whether LLM judges provide a reliable basis for auditing those choice",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129111",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26537v1",
+      "text": "Even on conversations filtered for agreement among LLM judges, human respondents agree only unreliably on response types ($α$ = 0.16-0.29).",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "We find substantial limitations in LLM-based evaluation. Even on conversations filtered for agreement among LLM judges, human respondents agree only unreliably on response types ($α$ = 0.16-0.29).",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129112",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26537v1",
+      "text": "humans apply non-directness differently, even when given the same definition: humans label 46.8% of responses as non-direct, whereas individual judges label only 5-8%.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…among LLM judges, human respondents agree only unreliably on response types ($α$ = 0.16-0.29). More importantly, LLM judges and humans apply non-directness differently, even when given the same definition: humans label 46.8% of responses as non-direct, whereas individual judges label only 5-8%.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129113",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26537v1",
+      "text": "Most of this disagreement concerns conditional responses, which LLM judges almost always label as direct.",
+      "type": "other",
+      "support_in_text": 0.13,
+      "quote": "…LLM judges and humans apply non-directness differently, even when given the same definition: humans label 46.8% of responses as non-direct, whereas individual judges label only 5-8%. Most of this disagreement concerns conditional responses, which LLM judges almost always label as direct.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129114",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26537v1",
+      "text": "Assistants also frequently answer directly when non-direct strategies are recommended.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Most of this disagreement concerns conditional responses, which LLM judges almost always label as direct. Assistants also frequently answer directly when non-direct strategies are recommended.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129115",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26537v1",
+      "text": "LLM annotations suggest that this mismatch is concentrated among under-specified queries",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "Assistants also frequently answer directly when non-direct strategies are recommended. LLM annotations suggest that this mismatch is concentrated among under-specified queries, but human annotations do not support that conclusion.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129116",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26537v1",
+      "text": "human annotations do not support that conclusion.",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "Assistants also frequently answer directly when non-direct strategies are recommended. LLM annotations suggest that this mismatch is concentrated among under-specified queries, but human annotations do not support that conclusion.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129117",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26537v1",
+      "text": "For such queries, non-direct responses are associated with higher reply quality, with no comparable advantage for well-specified requests.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "LLM annotations suggest that this mismatch is concentrated among under-specified queries, but human annotations do not support that conclusion. For such queries, non-direct responses are associated with higher reply quality, with no comparable advantage for well-specified requests.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129118",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26552v1",
+      "text": "Yet prior studies report mixed findings on whether and how LLMs respond to prompted stakes (e.g., point incentives, monetary payoffs, or health",
+      "type": "empirical",
+      "support_in_text": 0.5,
+      "quote": "Yet prior studies report mixed findings on whether and how LLMs respond to prompted stakes (e.g., point incentives, monetary payoffs, or health and social consequences), leaving unresolved whether such cues alter factual accuracy, confidence monitoring, or the decision threshold for abstaining.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129119",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26552v1",
+      "text": "social consequences), leaving unresolved whether such cues alter factual accuracy, confidence monitoring, or the decision threshold for abstaining.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "Yet prior studies report mixed findings on whether and how LLMs respond to prompted stakes (e.g., point incentives, monetary payoffs, or health and social consequences), leaving unresolved whether such cues alter factual accuracy, confidence monitoring, or the decision threshold for abstaining.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129120",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26552v1",
+      "text": "decision theory, we design a three-stage experiment.",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "…stakes (e.g., point incentives, monetary payoffs, or health and social consequences), leaving unresolved whether such cues alter factual accuracy, confidence monitoring, or the decision threshold for abstaining. Drawing on metacognitive and decision theory, we design a three-stage experiment.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129121",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26552v1",
+      "text": "Models first answer forced-choice questions independently under neutral and staked prompts to test accuracy; locking each model's neutral answer, downstream stages then elicit verbal confidence",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "…a three-stage experiment. Models first answer forced-choice questions independently under neutral and staked prompts to test accuracy; locking each model's neutral answer, downstream stages then elicit verbal confidence and test submit-or-abstain decisions with or without that confidence report.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129122",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26552v1",
+      "text": "test submit-or-abstain decisions with or without that confidence report.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "…a three-stage experiment. Models first answer forced-choice questions independently under neutral and staked prompts to test accuracy; locking each model's neutral answer, downstream stages then elicit verbal confidence and test submit-or-abstain decisions with or without that confidence report.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129123",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26552v1",
+      "text": "Across GPT-5.2, Claude Sonnet 5.5, DeepSeek-V3",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…decisions with or without that confidence report. Across GPT-5.2, Claude Sonnet 5.5, DeepSeek-V3, and Gemma 3 27B, higher stakes leave forced-choice accuracy unchanged and shift confidence only weakly and inconsistently, yet consistently increase abstention, even when confidence is held constant.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129124",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26552v1",
+      "text": "Gemma 3 27B, higher stakes leave forced-choice accuracy unchanged and shift confidence only weakly",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…decisions with or without that confidence report. Across GPT-5.2, Claude Sonnet 5.5, DeepSeek-V3, and Gemma 3 27B, higher stakes leave forced-choice accuracy unchanged and shift confidence only weakly and inconsistently, yet consistently increase abstention, even when confidence is held constant.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129125",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26552v1",
+      "text": "inconsistently, yet consistently increase abstention, even when confidence is held constant.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "…decisions with or without that confidence report. Across GPT-5.2, Claude Sonnet 5.5, DeepSeek-V3, and Gemma 3 27B, higher stakes leave forced-choice accuracy unchanged and shift confidence only weakly and inconsistently, yet consistently increase abstention, even when confidence is held constant.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129126",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26552v1",
+      "text": "native test-time reasoning attenuate or eliminate this high-stakes caution, especially when consequences are quantified rather than qualitative, suggesting that direct, non-reasoning caution reflects a default heuristic response to high-stakes cues rather than stable risk and loss preferences or a reasoning-invariant value-alignment constraint.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Prompted expected-value calculation and native test-time reasoning attenuate or eliminate this high-stakes caution, especially when consequences are quantified rather than qualitative, suggesting that direct, non-reasoning caution reflects a default heuristic response to high-stakes cues rather than",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129127",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26552v1",
+      "text": "Critically, the stricter submission thresholds do not improve accuracy or confidence discrimination in our tests.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…direct, non-reasoning caution reflects a default heuristic response to high-stakes cues rather than stable risk and loss preferences or a reasoning-invariant value-alignment constraint. Critically, the stricter submission thresholds do not improve accuracy or confidence discrimination in our tests.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129128",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26552v1",
+      "text": "Our findings that high-stakes caution doesn't improve overall correct-decision rates and rarely benefits linear utility motivate the development and use of systems that pair calibrated confidence with explicit decision rules.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…do not improve accuracy or confidence discrimination in our tests. Our findings that high-stakes caution doesn't improve overall correct-decision rates and rarely benefits linear utility motivate the development and use of systems that pair calibrated confidence with explicit decision rules.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129129",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26618v1",
+      "text": "Multimodal Learning Analytics in Open-Ended Learning Environments",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Multimodal Learning Analytics in Open-Ended Learning Environments",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129130",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26618v1",
+      "text": "introduces a Human-AI framework for implementing MMLA in K-12 open-ended learning environments.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "This chapter provides an overview of Multimodal Learning Analytics (MMLA) and introduces a Human-AI framework for implementing MMLA in K-12 open-ended learning environments.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129131",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "LLM coding agents that reason at run time pay on every execution.",
+      "type": "other",
+      "support_in_text": 0.13,
+      "quote": "Long-horizon manipulation faces a long tail of scenarios, objects, and exceptions. Learned policies keep capability in network weights and pay for each new scenario and task with demonstrations and retraining; LLM coding agents that reason at run time pay on every execution.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129132",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "We present explicit intelligence, which represents every robot task, from a single pick-and-place to a multi-hour workflow, as one nested statechart of interpretable programs: pre-compiled, parametric code-as-policies built from a shared atomic skill library.",
+      "type": "other",
+      "support_in_text": 0.23,
+      "quote": "…at run time pay on every execution. We present explicit intelligence, which represents every robot task, from a single pick-and-place to a multi-hour workflow, as one nested statechart of interpretable programs: pre-compiled, parametric code-as-policies built from a shared atomic skill library.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129133",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "Coding agents iterate the statechart offline in a real2sim2real proving ground, a structured, physics-aligned digital twin of the scenario that matches the real robot down to its command-to-joint chain.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…programs: pre-compiled, parametric code-as-policies built from a shared atomic skill library. Coding agents iterate the statechart offline in a real2sim2real proving ground, a structured, physics-aligned digital twin of the scenario that matches the real robot down to its command-to-joint chain.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129134",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "We then deploy the statechart on the real robot as is.",
+      "type": "empirical",
+      "support_in_text": 0.25,
+      "quote": "Coding agents iterate the statechart offline in a real2sim2real proving ground, a structured, physics-aligned digital twin of the scenario that matches the real robot down to its command-to-joint chain. We then deploy the statechart on the real robot as is.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129135",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "Explicit intelligence is efficient",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "We then deploy the statechart on the real robot as is. Explicit intelligence is efficient and real-time: one pre-compiled skill plans the whole motion in real time for any goal in the goal domain, with no LLM inference when planning and acting.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129136",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "real-time: one pre-compiled skill plans the whole motion in real time for any goal in the goal domain, with no LLM inference when planning and acting.",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "We then deploy the statechart on the real robot as is. Explicit intelligence is efficient and real-time: one pre-compiled skill plans the whole motion in real time for any goal in the goal domain, with no LLM inference when planning and acting.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129137",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "It is closed-loop, and therefore robust",
+      "type": "causal",
+      "support_in_text": 0.25,
+      "quote": "It is closed-loop, and therefore robust and safe to deploy: an inner loop in every atomic skill tolerates state estimation error and refines the planned motion periodically; an outer-loop vision monitor reports deviations, and the statechart then enters recovery branches upon need, so the robot neve",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129138",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "safe to deploy: an inner loop in every atomic skill tolerates state estimation error and refines the planned motion periodically",
+      "type": "empirical",
+      "support_in_text": 0.13,
+      "quote": "It is closed-loop, and therefore robust and safe to deploy: an inner loop in every atomic skill tolerates state estimation error and refines the planned motion periodically; an outer-loop vision monitor reports deviations, and the statechart then enters recovery branches upon need, so the robot neve",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129139",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "an outer-loop vision monitor reports deviations",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "It is closed-loop, and therefore robust and safe to deploy: an inner loop in every atomic skill tolerates state estimation error and refines the planned motion periodically; an outer-loop vision monitor reports deviations, and the statechart then enters recovery branches upon need, so the robot neve",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129140",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "the statechart then enters recovery branches upon need, so the robot never acts outside its statechart.",
+      "type": "other",
+      "support_in_text": 0.13,
+      "quote": "It is closed-loop, and therefore robust and safe to deploy: an inner loop in every atomic skill tolerates state estimation error and refines the planned motion periodically; an outer-loop vision monitor reports deviations, and the statechart then enters recovery branches upon need, so the robot neve",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129141",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "It is scalable: for a new failure or a new task, we only need to teach it once, with a few photos or a sentence as guidance",
+      "type": "normative",
+      "support_in_text": 0.35,
+      "quote": "…vision monitor reports deviations, and the statechart then enters recovery branches upon need, so the robot never acts outside its statechart. It is scalable: for a new failure or a new task, we only need to teach it once, with a few photos or a sentence as guidance and 2-20 iterations in the twin.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129142",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "2-20 iterations in the twin.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…vision monitor reports deviations, and the statechart then enters recovery branches upon need, so the robot never acts outside its statechart. It is scalable: for a new failure or a new task, we only need to teach it once, with a few photos or a sentence as guidance and 2-20 iterations in the twin.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129143",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "On a real mobile manipulator, one program picks and places continuously",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "Transferring a skill to a new scenario only requires changing a few parameters or lines of code. On a real mobile manipulator, one program picks and places continuously and fully autonomously at a shelf: 240 pick-and-places per hour, with a pause of under 1 s between them to look and plan.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129144",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "fully autonomously at a shelf: 240 pick-and-places per hour, with a pause of under 1 s between them to look and plan.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Transferring a skill to a new scenario only requires changing a few parameters or lines of code. On a real mobile manipulator, one program picks and places continuously and fully autonomously at a shelf: 240 pick-and-places per hour, with a pause of under 1 s between them to look and plan.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129145",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26639v1",
+      "text": "In a kitchen twin, a table-setting task of 19 subtasks executes as one statechart built from the same atomic skill library.",
+      "type": "statistical",
+      "support_in_text": 0.6,
+      "quote": "…one program picks and places continuously and fully autonomously at a shelf: 240 pick-and-places per hour, with a pause of under 1 s between them to look and plan. In a kitchen twin, a table-setting task of 19 subtasks executes as one statechart built from the same atomic skill library.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129146",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26839v1",
+      "text": "On-policy distillation (OPD) offers a promising way to transfer their capabilities to compact students, but it faces two challenges: a teacher may perform worse with paired RGB-T inputs than with a single modality, while conventional OPD aligns only joint predictions",
+      "type": "normative",
+      "support_in_text": 0.42,
+      "quote": "On-policy distillation (OPD) offers a promising way to transfer their capabilities to compact students, but it faces two challenges: a teacher may perform worse with paired RGB-T inputs than with a single modality, while conventional OPD aligns only joint predictions and does not explicitly preserve",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129147",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26839v1",
+      "text": "does not explicitly preserve modality-specific contributions or cross-modal interactions.",
+      "type": "descriptive",
+      "support_in_text": 0.42,
+      "quote": "On-policy distillation (OPD) offers a promising way to transfer their capabilities to compact students, but it faces two challenges: a teacher may perform worse with paired RGB-T inputs than with a single modality, while conventional OPD aligns only joint predictions and does not explicitly preserve",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129148",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26839v1",
+      "text": "Experiments on five RGB-T benchmarks spanning visual grounding",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "Experiments on five RGB-T benchmarks spanning visual grounding and question answering demonstrate that MA-OPD enables compact students to better exploit complementary RGB-T information by preserving reliable modality-specific knowledge while learning cross-modal interactions, achieving superior perf",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129149",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26839v1",
+      "text": "question answering demonstrate that MA-OPD enables compact students to better exploit complementary RGB-T information by preserving reliable modality-specific knowledge while learning cross-modal interactions, achieving superior performance over existing on-policy distillation methods on multiple visual grounding benchmarks.",
+      "type": "normative",
+      "support_in_text": 0.35,
+      "quote": "Experiments on five RGB-T benchmarks spanning visual grounding and question answering demonstrate that MA-OPD enables compact students to better exploit complementary RGB-T information by preserving reliable modality-specific knowledge while learning cross-modal interactions, achieving superior perf",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129150",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26893v1",
+      "text": "Human motion generation aims to synthesize motions that are both physically natural and consistent with textual conditions.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Human motion generation aims to synthesize motions that are both physically natural and consistent with textual conditions.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129151",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26893v1",
+      "text": "Although recent diffusion-based approaches achieve promising results, their objectives are mainly defined in the 3D motion space through reconstruction or distribution matching, providing only indirect supervision that may be misaligned with the perceptual quality of rendered motions.",
+      "type": "statistical",
+      "support_in_text": 0.42,
+      "quote": "…conditions. Although recent diffusion-based approaches achieve promising results, their objectives are mainly defined in the 3D motion space through reconstruction or distribution matching, providing only indirect supervision that may be misaligned with the perceptual quality of rendered motions.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129152",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26893v1",
+      "text": "In this work, we propose a perception-guided post-training framework that optimizes motion generation through perceptual feedback from rendered videos.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…or distribution matching, providing only indirect supervision that may be misaligned with the perceptual quality of rendered motions. In this work, we propose a perception-guided post-training framework that optimizes motion generation through perceptual feedback from rendered videos.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129153",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26893v1",
+      "text": "better align with human judgments of individual samples.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "…comprehensive feedback for refining the generation policy. Motivated by the same gap between motion-space proximity and visual perception, we also design rendering-aware metrics that complement conventional motion-space evaluation and better align with human judgments of individual samples.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129154",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26893v1",
+      "text": "By bridging 3D motion synthesis and video-based perceptual assessment, our framework enables more realistic, coherent, and semantically aligned human motion generation.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…metrics that complement conventional motion-space evaluation and better align with human judgments of individual samples. By bridging 3D motion synthesis and video-based perceptual assessment, our framework enables more realistic, coherent, and semantically aligned human motion generation.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129155",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26929v1",
+      "text": "anxiety each increased symptom endorsement on both questionnaires, with little change on an empathy questionnaire.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "We supplied no questionnaire items or example answers during training. Maps associated with depression and anxiety each increased symptom endorsement on both questionnaires, with little change on an empathy questionnaire.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129156",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26929v1",
+      "text": "The depression effect was seen across five independent training runs.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "Maps associated with depression and anxiety each increased symptom endorsement on both questionnaires, with little change on an empathy questionnaire. The depression effect was seen across five independent training runs.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129157",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26929v1",
+      "text": "Across 295 maps, the similarity between maps correlated with the similarity of response profiles estimated from token probabilities.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "The depression effect was seen across five independent training runs. Across 295 maps, the similarity between maps correlated with the similarity of response profiles estimated from token probabilities.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129158",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26929v1",
+      "text": "Sampled scores showed a similar association among 140 eligible maps.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "Across 295 maps, the similarity between maps correlated with the similarity of response profiles estimated from token probabilities. Sampled scores showed a similar association among 140 eligible maps.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129159",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26929v1",
+      "text": "These findings show that brain maps can steer questionnaire scores without explicit behavioural supervision.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Sampled scores showed a similar association among 140 eligible maps. These findings show that brain maps can steer questionnaire scores without explicit behavioural supervision.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129160",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26993v1",
+      "text": "Large Language Models (LLMs) acquire world knowledge implicitly through textual patterns, resulting in latent representations that are opaque, difficult to inspect, and challenging to edit.",
+      "type": "empirical",
+      "support_in_text": 0.25,
+      "quote": "Large Language Models (LLMs) acquire world knowledge implicitly through textual patterns, resulting in latent representations that are opaque, difficult to inspect, and challenging to edit.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129161",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26993v1",
+      "text": "This work investigates whether curated Knowledge Graphs (KGs) can serve as a controlled, editable semantic layer to ground these models.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…acquire world knowledge implicitly through textual patterns, resulting in latent representations that are opaque, difficult to inspect, and challenging to edit. This work investigates whether curated Knowledge Graphs (KGs) can serve as a controlled, editable semantic layer to ground these models.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129162",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26993v1",
+      "text": "Our results demonstrate that while KGEs can successfully recreate the geometric properties of both true and scrambled worlds, the alignment between KGEs and LLM embeddings depends on the semantic integrity of the underlying graph.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…that preserves graph statistics while destroying semantic relations. Our results demonstrate that while KGEs can successfully recreate the geometric properties of both true and scrambled worlds, the alignment between KGEs and LLM embeddings depends on the semantic integrity of the underlying graph.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129163",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26993v1",
+      "text": "These findings suggest that curated knowledge bases can act as a valid semantic layer that is, by construction, inspectable and editable",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "…LLM embeddings depends on the semantic integrity of the underlying graph. These findings suggest that curated knowledge bases can act as a valid semantic layer that is, by construction, inspectable and editable; a property we argue makes it a promising direction for correcting LLM representations.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129164",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.26993v1",
+      "text": "a property we argue makes it a promising direction for correcting LLM representations.",
+      "type": "descriptive",
+      "support_in_text": 0.32,
+      "quote": "…LLM embeddings depends on the semantic integrity of the underlying graph. These findings suggest that curated knowledge bases can act as a valid semantic layer that is, by construction, inspectable and editable; a property we argue makes it a promising direction for correcting LLM representations.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129165",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27075v1",
+      "text": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129166",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27075v1",
+      "text": "A growing body of research suggests that their activation patterns can predict human neural responses.",
+      "type": "predictive",
+      "support_in_text": 0.32,
+      "quote": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129167",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27075v1",
+      "text": "These findings are increasingly viewed as evidence that LLMs and brains compute similarly.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as evidence that LLMs and brains compute similarly.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129168",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27075v1",
+      "text": "This inference is called LLMorphism by some, a heuristic in which fluent language is treated as evidence of a mind.",
+      "type": "descriptive",
+      "support_in_text": 0.5,
+      "quote": "These findings are increasingly viewed as evidence that LLMs and brains compute similarly. This inference is called LLMorphism by some, a heuristic in which fluent language is treated as evidence of a mind.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129169",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27075v1",
+      "text": "Here, we categorize the claims made by brain-LLM alignment studies into four levels of increasing strength, ranging from linear predictivity to LLMs as theories of cognition, and show that the stronger claims rest on weak methodological grounds.",
+      "type": "descriptive",
+      "support_in_text": 0.35,
+      "quote": "…fluent language is treated as evidence of a mind. Here, we categorize the claims made by brain-LLM alignment studies into four levels of increasing strength, ranging from linear predictivity to LLMs as theories of cognition, and show that the stronger claims rest on weak methodological grounds.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129170",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27075v1",
+      "text": "Reported alignment can be inflated by various confounds",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…into four levels of increasing strength, ranging from linear predictivity to LLMs as theories of cognition, and show that the stronger claims rest on weak methodological grounds. Reported alignment can be inflated by various confounds and is highly dependent on the choice of similarity measure.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129171",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27075v1",
+      "text": "is highly dependent on the choice of similarity measure.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…into four levels of increasing strength, ranging from linear predictivity to LLMs as theories of cognition, and show that the stronger claims rest on weak methodological grounds. Reported alignment can be inflated by various confounds and is highly dependent on the choice of similarity measure.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129172",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27075v1",
+      "text": "In addition, claims of a shared mechanism tend to fail under targeted, controlled testing.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Reported alignment can be inflated by various confounds and is highly dependent on the choice of similarity measure. In addition, claims of a shared mechanism tend to fail under targeted, controlled testing.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129173",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27075v1",
+      "text": "Finally, we present design principles that alignment studies must meet before drawing conclusions about human cognition based on observations from LLMs.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "In addition, claims of a shared mechanism tend to fail under targeted, controlled testing. Finally, we present design principles that alignment studies must meet before drawing conclusions about human cognition based on observations from LLMs.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129174",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27082v1",
+      "text": "An articulated object's appearance does not fully specify how a robot should interact with it.",
+      "type": "normative",
+      "support_in_text": 0.25,
+      "quote": "An articulated object's appearance does not fully specify how a robot should interact with it.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129175",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27082v1",
+      "text": "A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and interaction outcomes.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and interaction outcomes.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129176",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27082v1",
+      "text": "We present Act2See, a vision-language-model-guided framework that maintains this information as structured memory for a single-arm robot.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and interaction outcomes. We present Act2See, a vision-language-model-guided framework that maintains this information as structured memory for a single-arm robot.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129177",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27082v1",
+      "text": "tool-center-point trajectories update its joint estimates, while aligned depth observations are fused to update its part geometry.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Each executed interaction updates the structured memory. RGB-D observations and tool-center-point trajectories update its joint estimates, while aligned depth observations are fused to update its part geometry.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129178",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27082v1",
+      "text": "kinematic components are stored in the URDF and guide subsequent linear or circular manipulation.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "RGB-D observations and tool-center-point trajectories update its joint estimates, while aligned depth observations are fused to update its part geometry. These geometric and kinematic components are stored in the URDF and guide subsequent linear or circular manipulation.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129179",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27082v1",
+      "text": "compare two system ablations of sequential planning",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "…together with the URDF to select the next action. We evaluate articulated reconstruction and compare two system ablations of sequential planning and reconstruction against Full Act2See and a prior-axis condition initialized from an axis estimated and retained during a preceding Act2See interaction.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129180",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27082v1",
+      "text": "reconstruction against Full Act2See and a prior-axis condition initialized from an axis estimated",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…together with the URDF to select the next action. We evaluate articulated reconstruction and compare two system ablations of sequential planning and reconstruction against Full Act2See and a prior-axis condition initialized from an axis estimated and retained during a preceding Act2See interaction.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129181",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27082v1",
+      "text": "retained during a preceding Act2See interaction.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…together with the URDF to select the next action. We evaluate articulated reconstruction and compare two system ablations of sequential planning and reconstruction against Full Act2See and a prior-axis condition initialized from an axis estimated and retained during a preceding Act2See interaction.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129182",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27082v1",
+      "text": "In fixed real-robot setups, Act2See succeeds in 5/5 drawer runs",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…estimated and retained during a preceding Act2See interaction. In fixed real-robot setups, Act2See succeeds in 5/5 drawer runs and 4/5 door runs under a qualitative visual success criterion; single memory-disabled and prior-memory cases illustrate how retained structure changes subsequent behavior.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129183",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27082v1",
+      "text": "4/5 door runs under a qualitative visual success criterion; single memory-disabled and prior-memory cases illustrate how retained structure changes subsequent behavior.",
+      "type": "statistical",
+      "support_in_text": 0.35,
+      "quote": "…estimated and retained during a preceding Act2See interaction. In fixed real-robot setups, Act2See succeeds in 5/5 drawer runs and 4/5 door runs under a qualitative visual success criterion; single memory-disabled and prior-memory cases illustrate how retained structure changes subsequent behavior.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129184",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27082v1",
+      "text": "project details are available at https://lauyihong.github.io/act2see/.",
+      "type": "statistical",
+      "support_in_text": 0.65,
+      "quote": "…setups, Act2See succeeds in 5/5 drawer runs and 4/5 door runs under a qualitative visual success criterion; single memory-disabled and prior-memory cases illustrate how retained structure changes subsequent behavior. Code and project details are available at https://lauyihong.github.io/act2see/.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129185",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27231v1",
+      "text": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129186",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27231v1",
+      "text": "Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129187",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27231v1",
+      "text": "We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129188",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27231v1",
+      "text": "overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off.",
+      "type": "other",
+      "support_in_text": 0.35,
+      "quote": "…we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129189",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27231v1",
+      "text": "even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129190",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27231v1",
+      "text": "With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs.",
+      "run_id": "50010089821",
+      "status": "extracted"
+    },
+    {
+      "id": "clm_129191",
+      "source_id": "src_arxiv-csai_http://arxiv.org/abs/2612.27231v1",
+      "text": "videos against community-released VAEs.",
+      "type": "descriptive",
+      "support_in_text": 0.25,
+      "quote": "…at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs.",
+      "run_id": "50010089821",
       "status": "extracted"
     }
   ],
