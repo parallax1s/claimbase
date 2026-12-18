@@ -3,37 +3,37 @@
 Fog-of-war over the claim graph: lit where judged, dim where extracted,
 dark where the mole has not yet dug.
 
-run 50010089821 · sources 3004 · claims 77071 · edges 1279 · verified 73
+run 50254987371 · sources 3029 · claims 77239 · edges 1279 · verified 73
 
 ## Districts
 
 ```text
 Multi-Agent LLM Systems                ░░░░░░░░░░    577 claims  ⚡0
 Anthropic Company Moves                ▓░░░░░░░░░    541 claims  ⚡0
-Cross-Modal Knowledge Distillation     ░░░░░░░░░░    445 claims  ⚡0
-Latent Variable and Neural Models      ░░░░░░░░░░    357 claims  ⚡0
+Cross-Modal Knowledge Distillation     ░░░░░░░░░░    447 claims  ⚡0
+Latent Variable and Neural Models      ░░░░░░░░░░    358 claims  ⚡0
 Control Monitor Benchmarks             ░░░░░░░░░░    328 claims  ⚡0
 LLM Architecture Research              ░░░░░░░░░░    302 claims  ⚡0
-prediction · accuracy · predictions    ░░░░░░░░░░    266 claims  ⚡0
+prediction · accuracy · predictions    ░░░░░░░░░░    269 claims  ⚡0
 AI Existential Risk Discourse          ▓░░░░░░░░░    235 claims  ⚡0
 training · models · ground             ░░░░░░░░░░    234 claims  ⚡0
 Neural Decoding and Brain-AI           ░░░░░░░░░░    211 claims  ⚡0
 Temporal Image Consistency             ░░░░░░░░░░    208 claims  ⚡0
 Model Arena Leaderboard Churn          ▓▓▓▓░░░░░░    193 claims  ⚡0
 jensen · huang · nvidia                ░░░░░░░░░░    192 claims  ⚡0
-Benchmark Baselines and Agent Scaling  ░░░░░░░░░░    179 claims  ⚡0
+Benchmark Baselines and Agent Scaling  ░░░░░░░░░░    181 claims  ⚡0
 layers · layer · spatial               ░░░░░░░░░░    174 claims  ⚡0
-semantic · inference · task            ░░░░░░░░░░    172 claims  ⚡0
+semantic · inference · task            ░░░░░░░░░░    174 claims  ⚡0
 Corrigibility Value Tension            ░░░░░░░░░░    167 claims  ⚡0
-Alignment Faking Detection Thresholds  ░░░░░░░░░░    163 claims  ⚡0
+Alignment Faking Detection Thresholds  ░░░░░░░░░░    164 claims  ⚡0
 astra · gpt · sol                      ░░░░░░░░░░    157 claims  ⚡0
 AI Welfare and Moral Status            ░░░░░░░░░░    152 claims  ⚡0
 Claude Adaptive Thinking Toggle        ░░░░░░░░░░    151 claims  ⚡0
 alignment · generalisation · work      ░░░░░░░░░░    144 claims  ⚡0
 modality · modalities · multimodal     ░░░░░░░░░░    143 claims  ⚡0
-Weak-to-Strong Generalization          ░░░░░░░░░░    142 claims  ⚡0
+Weak-to-Strong Generalization          ░░░░░░░░░░    141 claims  ⚡0
 OpenAI Political PAC Activity          ▓░░░░░░░░░    140 claims  ⚡0
-… and 7239 smaller districts (69226 claims)
+… and 7260 smaller districts (69426 claims)
 ```
 
 ## Sharpest fault
