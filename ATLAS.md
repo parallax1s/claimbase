@@ -3,37 +3,37 @@
 Fog-of-war over the claim graph: lit where judged, dim where extracted,
 dark where the mole has not yet dug.
 
-run 51290166231 · sources 3126 · claims 83951 · edges 1279 · verified 73
+run 51549451232 · sources 3150 · claims 84137 · edges 1279 · verified 73
 
 ## Districts
 
 ```text
 Anthropic Company Moves                ▓░░░░░░░░░    817 claims  ⚡0
 Multi-Agent LLM Systems                ░░░░░░░░░░    599 claims  ⚡0
-Cross-Modal Knowledge Distillation     ░░░░░░░░░░    459 claims  ⚡0
+Cross-Modal Knowledge Distillation     ░░░░░░░░░░    461 claims  ⚡0
 Latent Variable and Neural Models      ░░░░░░░░░░    373 claims  ⚡0
 Control Monitor Benchmarks             ░░░░░░░░░░    337 claims  ⚡0
 LLM Architecture Research              ░░░░░░░░░░    306 claims  ⚡0
-prediction · accuracy · predictions    ░░░░░░░░░░    274 claims  ⚡0
+prediction · accuracy · predictions    ░░░░░░░░░░    276 claims  ⚡0
 AI Existential Risk Discourse          ▓░░░░░░░░░    252 claims  ⚡0
-training · models · ground             ░░░░░░░░░░    244 claims  ⚡0
+training · models · ground             ░░░░░░░░░░    246 claims  ⚡0
 astra · gpt · sol                      ░░░░░░░░░░    223 claims  ⚡0
 Model Arena Leaderboard Churn          ▓▓▓▓░░░░░░    221 claims  ⚡0
 Neural Decoding and Brain-AI           ░░░░░░░░░░    215 claims  ⚡0
-Temporal Image Consistency             ░░░░░░░░░░    210 claims  ⚡0
+Temporal Image Consistency             ░░░░░░░░░░    211 claims  ⚡0
 jensen · huang · nvidia                ░░░░░░░░░░    198 claims  ⚡0
-Benchmark Baselines and Agent Scaling  ░░░░░░░░░░    187 claims  ⚡0
+Benchmark Baselines and Agent Scaling  ░░░░░░░░░░    190 claims  ⚡0
 AI Welfare and Moral Status            ░░░░░░░░░░    181 claims  ⚡0
 OpenAI Political PAC Activity          ▓░░░░░░░░░    177 claims  ⚡0
-layers · layer · spatial               ░░░░░░░░░░    177 claims  ⚡0
+layers · spatial · layer               ░░░░░░░░░░    177 claims  ⚡0
 semantic · inference · task            ░░░░░░░░░░    176 claims  ⚡0
 Alignment Faking Detection Thresholds  ░░░░░░░░░░    170 claims  ⚡0
 Corrigibility Value Tension            ░░░░░░░░░░    170 claims  ⚡0
+Claude Adaptive Thinking Toggle        ░░░░░░░░░░    154 claims  ⚡0
 alignment · generalisation · work      ░░░░░░░░░░    154 claims  ⚡0
-Claude Adaptive Thinking Toggle        ░░░░░░░░░░    153 claims  ⚡0
 Frontier Safety Frameworks             ▓░░░░░░░░░    148 claims  ⚡0
-Safety Intervention Priorities         ░░░░░░░░░░    147 claims  ⚡0
-… and 7726 smaller districts (75357 claims)
+Safety Intervention Priorities         ░░░░░░░░░░    148 claims  ⚡0
+… and 7734 smaller districts (75511 claims)
 ```
 
 ## Sharpest fault
