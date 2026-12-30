@@ -3,17 +3,17 @@
 Fog-of-war over the claim graph: lit where judged, dim where extracted,
 dark where the mole has not yet dug.
 
-run 52492429073 · sources 3196 · claims 84508 · edges 1279 · verified 73
+run 52719875286 · sources 3219 · claims 84697 · edges 1279 · verified 73
 
 ## Districts
 
 ```text
 Anthropic Company Moves                ▓░░░░░░░░░    817 claims  ⚡0
 Multi-Agent LLM Systems                ░░░░░░░░░░    603 claims  ⚡0
-Cross-Modal Knowledge Distillation     ░░░░░░░░░░    462 claims  ⚡0
+Cross-Modal Knowledge Distillation     ░░░░░░░░░░    463 claims  ⚡0
 Latent Variable and Neural Models      ░░░░░░░░░░    374 claims  ⚡0
 Control Monitor Benchmarks             ░░░░░░░░░░    337 claims  ⚡0
-LLM Architecture Research              ░░░░░░░░░░    308 claims  ⚡0
+LLM Architecture Research              ░░░░░░░░░░    309 claims  ⚡0
 prediction · accuracy · predictions    ░░░░░░░░░░    277 claims  ⚡0
 AI Existential Risk Discourse          ▓░░░░░░░░░    252 claims  ⚡0
 training · models · ground             ░░░░░░░░░░    247 claims  ⚡0
@@ -27,13 +27,13 @@ AI Welfare and Moral Status            ░░░░░░░░░░    181 cla
 layers · spatial · layer               ░░░░░░░░░░    178 claims  ⚡0
 OpenAI Political PAC Activity          ▓░░░░░░░░░    177 claims  ⚡0
 semantic · inference · task            ░░░░░░░░░░    176 claims  ⚡0
-Alignment Faking Detection Thresholds  ░░░░░░░░░░    170 claims  ⚡0
+Alignment Faking Detection Thresholds  ░░░░░░░░░░    171 claims  ⚡0
 Corrigibility Value Tension            ░░░░░░░░░░    170 claims  ⚡0
 Claude Adaptive Thinking Toggle        ░░░░░░░░░░    155 claims  ⚡0
 alignment · generalisation · work      ░░░░░░░░░░    154 claims  ⚡0
 Safety Intervention Priorities         ░░░░░░░░░░    150 claims  ⚡0
 Frontier Safety Frameworks             ▓░░░░░░░░░    148 claims  ⚡0
-… and 7754 smaller districts (75857 claims)
+… and 7765 smaller districts (76029 claims)
 ```
 
 ## Sharpest fault
