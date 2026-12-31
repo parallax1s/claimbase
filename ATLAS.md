@@ -3,18 +3,18 @@
 Fog-of-war over the claim graph: lit where judged, dim where extracted,
 dark where the mole has not yet dug.
 
-run 52719875286 · sources 3219 · claims 84697 · edges 1279 · verified 73
+run 52939348405 · sources 3237 · claims 84856 · edges 1279 · verified 73
 
 ## Districts
 
 ```text
 Anthropic Company Moves                ▓░░░░░░░░░    817 claims  ⚡0
-Multi-Agent LLM Systems                ░░░░░░░░░░    603 claims  ⚡0
-Cross-Modal Knowledge Distillation     ░░░░░░░░░░    463 claims  ⚡0
-Latent Variable and Neural Models      ░░░░░░░░░░    374 claims  ⚡0
+Multi-Agent LLM Systems                ░░░░░░░░░░    606 claims  ⚡0
+Cross-Modal Knowledge Distillation     ░░░░░░░░░░    464 claims  ⚡0
+Latent Variable and Neural Models      ░░░░░░░░░░    376 claims  ⚡0
 Control Monitor Benchmarks             ░░░░░░░░░░    337 claims  ⚡0
-LLM Architecture Research              ░░░░░░░░░░    309 claims  ⚡0
-prediction · accuracy · predictions    ░░░░░░░░░░    277 claims  ⚡0
+LLM Architecture Research              ░░░░░░░░░░    311 claims  ⚡0
+prediction · accuracy · predictions    ░░░░░░░░░░    278 claims  ⚡0
 AI Existential Risk Discourse          ▓░░░░░░░░░    252 claims  ⚡0
 training · models · ground             ░░░░░░░░░░    247 claims  ⚡0
 astra · gpt · sol                      ░░░░░░░░░░    224 claims  ⚡0
@@ -22,7 +22,7 @@ Model Arena Leaderboard Churn          ▓▓▓▓░░░░░░    221 cla
 Neural Decoding and Brain-AI           ░░░░░░░░░░    216 claims  ⚡0
 Temporal Image Consistency             ░░░░░░░░░░    211 claims  ⚡0
 jensen · huang · nvidia                ░░░░░░░░░░    198 claims  ⚡0
-Benchmark Baselines and Agent Scaling  ░░░░░░░░░░    190 claims  ⚡0
+Benchmark Baselines and Agent Scaling  ░░░░░░░░░░    191 claims  ⚡0
 AI Welfare and Moral Status            ░░░░░░░░░░    181 claims  ⚡0
 layers · spatial · layer               ░░░░░░░░░░    178 claims  ⚡0
 OpenAI Political PAC Activity          ▓░░░░░░░░░    177 claims  ⚡0
@@ -33,7 +33,7 @@ Claude Adaptive Thinking Toggle        ░░░░░░░░░░    155 cla
 alignment · generalisation · work      ░░░░░░░░░░    154 claims  ⚡0
 Safety Intervention Priorities         ░░░░░░░░░░    150 claims  ⚡0
 Frontier Safety Frameworks             ▓░░░░░░░░░    148 claims  ⚡0
-… and 7765 smaller districts (76029 claims)
+… and 7773 smaller districts (76169 claims)
 ```
 
 ## Sharpest fault
